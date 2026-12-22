@@ -1,0 +1,1201 @@
+Employee_ID,Age,Gender,Department,Job_Level,Education,Years_Experience,Performance_Rating,AI_Training_Hours,AI_Tools_Used,AI_Projects_Completed,AI_Certifications,AI_Fluency_Score,AI_Fluency_Level
+EMP10000,32,Male,Data & Analytics,Senior,Bachelor,10.4,3.4,60.0,7,5,1,98.0,High
+EMP10001,38,Male,IT Support,Junior,Bachelor,20.8,4.3,21.0,2,0,2,53.3,Medium
+EMP10002,34,Male,HR,Junior,Bachelor,7.8,4.2,13.0,0,1,1,32.6,Low
+EMP10003,28,Male,Sales,Mid,Bachelor,7.4,2.6,32.0,8,1,1,82.2,High
+EMP10004,32,Male,Engineering,Mid,Master,9.8,2.9,30.0,6,2,0,52.1,Medium
+EMP10005,29,Male,Engineering,Senior,Master,8.1,4.1,24.0,3,1,1,67.9,High
+EMP10006,31,Female,Engineering,Senior,Bachelor,7.7,1.5,18.0,5,1,1,59.5,Medium
+EMP10007,29,Male,Customer Success,Mid,Bachelor,6.9,3.3,13.0,0,2,1,22.9,Low
+EMP10008,30,Female,Sales,Mid,Diploma,9.4,2.4,14.0,3,0,2,40.6,Medium
+EMP10009,32,Female,Operations,Manager,Master,16.2,3.1,37.0,4,1,0,64.3,Medium
+EMP10010,25,Male,Engineering,Mid,Master,4.6,3.2,48.0,7,4,0,98.0,High
+EMP10011,24,Male,IT Support,Mid,Bachelor,0.3,3.1,16.0,2,0,0,47.0,Medium
+EMP10012,22,Male,Finance,Junior,Master,0.0,3.0,35.0,5,3,1,55.2,Medium
+EMP10013,22,Female,Engineering,Senior,Bachelor,0.0,2.6,,7,2,1,50.0,Medium
+EMP10014,23,Male,Engineering,Senior,Master,0.0,5.0,21.0,3,1,0,16.8,Low
+EMP10015,31,Male,Engineering,Junior,Diploma,8.3,4.7,49.0,6,2,0,88.8,High
+EMP10016,25,Male,Product,Junior,Bachelor,4.5,2.6,1.0,2,1,0,28.6,Low
+EMP10017,34,Female,Marketing,Senior,Bachelor,9.5,4.5,5.0,5,4,0,69.7,High
+EMP10018,31,Female,Data & Analytics,Senior,Bachelor,11.1,3.1,46.0,8,4,1,98.0,High
+EMP10019,22,Male,Product,Mid,Bachelor,1.0,3.5,9.0,3,2,0,44.8,Medium
+EMP10020,34,Female,Sales,Manager,Bachelor,10.5,3.4,38.0,6,1,0,68.0,High
+EMP10021,35,Male,Engineering,Junior,Bachelor,12.7,2.9,18.0,4,1,2,66.2,High
+EMP10022,25,Male,Product,Mid,MBA,6.2,4.1,0.0,8,1,1,73.2,High
+EMP10023,33,Female,Data & Analytics,Manager,Master,12.5,3.5,39.0,9,4,1,98.0,High
+EMP10024,25,Male,Data & Analytics,Mid,Bachelor,3.0,3.1,41.0,6,4,0,87.1,High
+EMP10025,31,Male,Finance,Senior,PhD,8.5,2.5,23.0,3,1,0,42.1,Medium
+EMP10026,23,Male,Engineering,Mid,Bachelor,1.2,2.8,26.0,1,0,1,49.3,Medium
+EMP10027,22,Female,Marketing,Mid,Diploma,0.0,2.3,38.0,4,0,0,39.4,Medium
+EMP10028,28,Female,Sales,Manager,Bachelor,1.8,3.4,44.0,4,5,0,98.0,High
+EMP10029,30,Female,Engineering,Mid,PhD,12.1,2.6,33.0,4,0,2,42.7,Medium
+EMP10030,28,Female,Sales,Lead,Master,6.3,3.2,19.0,3,1,2,66.4,High
+EMP10031,23,Male,Engineering,Junior,MBA,1.8,4.4,26.0,4,3,0,75.8,High
+EMP10032,28,Male,Engineering,Junior,Diploma,5.9,4.2,66.0,6,3,1,98.0,High
+EMP10033,32,Male,IT Support,Junior,Bachelor,8.5,3.4,119.0,2,1,3,98.0,High
+EMP10034,30,Male,IT Support,Senior,Diploma,7.6,3.3,5.0,3,1,0,26.3,Low
+EMP10035,32,Male,Finance,Mid,Bachelor,6.8,4.7,23.0,5,1,1,51.4,Medium
+EMP10036,26,Female,Product,Lead,Bachelor,8.6,3.8,9.0,2,0,2,55.2,Medium
+EMP10037,38,Male,Engineering,Mid,Bachelor,13.5,3.2,12.0,2,0,2,30.8,Low
+EMP10038,23,Male,Operations,Manager,Master,0.0,2.4,8.0,2,1,1,38.2,Medium
+EMP10039,33,Male,Data & Analytics,Junior,Bachelor,10.1,3.7,36.0,8,3,0,98.0,High
+EMP10040,38,Male,Engineering,Lead,Master,18.6,4.0,32.0,8,1,0,90.9,High
+EMP10041,33,Female,Marketing,Senior,Master,11.0,3.0,8.0,1,0,2,35.5,Medium
+EMP10042,29,Male,Engineering,Senior,MBA,4.5,3.6,33.0,3,0,2,63.0,Medium
+EMP10043,27,Male,Customer Success,Lead,MBA,7.5,3.1,6.0,2,0,1,38.6,Medium
+EMP10044,37,Female,Engineering,Senior,Bachelor,16.5,3.3,27.0,5,2,1,76.1,High
+EMP10045,22,Male,Operations,Senior,Bachelor,1.1,1.7,6.0,1,2,1,28.8,Low
+EMP10046,25,Male,Product,Junior,Bachelor,4.4,3.2,3.0,5,2,1,34.9,Low
+EMP10047,28,Male,Marketing,Junior,Bachelor,10.8,4.1,9.0,2,0,1,34.9,Low
+EMP10048,38,Female,Marketing,Manager,Bachelor,20.4,3.0,,1,1,1,43.3,Medium
+EMP10049,33,Other,Engineering,Senior,Bachelor,9.6,3.4,26.0,3,0,1,33.0,Low
+EMP10050,25,Female,IT Support,Senior,Bachelor,6.2,2.9,4.0,5,2,0,44.3,Medium
+EMP10051,29,Male,HR,Mid,Diploma,7.8,3.7,,0,0,1,27.2,Low
+EMP10052,27,Female,IT Support,Junior,Master,6.0,3.2,11.0,4,0,1,57.2,Medium
+EMP10053,26,Male,Customer Success,Junior,Bachelor,0.6,2.7,20.0,3,0,0,18.7,Low
+EMP10054,36,Male,Sales,Senior,Master,13.7,4.3,33.0,3,0,1,63.8,Medium
+EMP10055,22,Male,IT Support,Mid,Bachelor,0.0,4.1,2.0,2,2,1,31.6,Low
+EMP10056,40,Male,Engineering,Junior,Bachelor,19.7,3.0,23.0,5,1,2,60.2,Medium
+EMP10057,35,Male,Engineering,Mid,Master,15.1,3.7,21.0,5,3,0,59.1,Medium
+EMP10058,37,Female,Engineering,Junior,Master,10.9,3.8,36.0,4,3,1,71.6,High
+EMP10059,28,Female,Product,Mid,Bachelor,6.0,3.8,6.0,3,1,0,39.5,Medium
+EMP10060,30,Male,Data & Analytics,Mid,Diploma,10.2,2.2,38.0,10,4,2,98.0,High
+EMP10061,22,Male,Engineering,Senior,PhD,0.0,4.1,40.0,4,2,0,76.1,High
+EMP10062,27,Male,Finance,Mid,Master,6.5,3.0,54.0,5,3,2,85.5,High
+EMP10063,33,Male,Product,Mid,Master,11.7,3.1,22.0,2,2,1,60.2,Medium
+EMP10064,38,Male,Product,Junior,Master,16.7,5.0,24.0,2,1,0,52.2,Medium
+EMP10065,24,Male,Marketing,Junior,Bachelor,1.5,3.6,9.0,1,0,2,8.9,Low
+EMP10066,28,Female,Engineering,Mid,Bachelor,3.6,3.1,66.0,5,2,3,98.0,High
+EMP10067,30,Male,Finance,Mid,Bachelor,5.8,1.9,27.0,3,0,0,41.7,Medium
+EMP10068,22,Male,Engineering,Senior,Master,1.4,4.4,26.0,6,1,0,71.3,High
+EMP10069,34,Male,IT Support,Mid,Master,12.0,2.5,41.0,7,2,0,97.9,High
+EMP10070,26,Male,HR,Senior,Bachelor,3.7,2.7,10.0,2,2,0,46.6,Medium
+EMP10071,29,Male,Engineering,Lead,Diploma,6.2,3.2,44.0,6,2,2,89.1,High
+EMP10072,28,Female,Engineering,Senior,PhD,5.4,4.4,58.0,3,3,3,98.0,High
+EMP10073,26,Male,Finance,Junior,Master,6.1,3.9,12.0,4,1,0,21.2,Low
+EMP10074,30,Female,Operations,Mid,Master,7.3,3.3,30.0,2,1,1,54.4,Medium
+EMP10075,29,Male,Operations,Junior,MBA,4.3,3.6,6.0,6,1,1,73.3,High
+EMP10076,28,Male,HR,Junior,Bachelor,7.5,3.0,6.0,2,1,0,19.0,Low
+EMP10077,26,Male,Engineering,Manager,MBA,3.6,3.5,18.0,5,1,0,61.5,Medium
+EMP10078,32,Female,Product,Junior,Bachelor,10.1,3.5,23.0,4,3,0,85.7,High
+EMP10079,40,Male,Engineering,Mid,MBA,21.2,4.1,17.0,3,0,1,53.4,Medium
+EMP10080,31,Female,Customer Success,Senior,Bachelor,9.0,4.1,0.0,4,1,1,53.2,Medium
+EMP10081,36,Male,Sales,Senior,PhD,14.6,3.7,38.0,3,0,1,38.0,Medium
+EMP10082,22,Female,Product,Mid,Diploma,0.0,3.1,3.0,1,1,0,6.7,Low
+EMP10083,31,Male,Engineering,Junior,Bachelor,8.6,3.9,14.0,4,0,1,60.6,Medium
+EMP10084,24,Female,Product,Mid,Master,3.2,3.3,13.0,4,0,1,51.3,Medium
+EMP10085,22,Male,Product,Mid,Diploma,0.0,2.6,9.0,2,0,2,35.5,Medium
+EMP10086,26,Female,Operations,Junior,Master,4.4,3.1,20.0,2,0,1,31.5,Low
+EMP10087,38,Male,Sales,Mid,MBA,16.2,3.5,1.0,4,0,2,44.5,Medium
+EMP10088,36,Male,Customer Success,Junior,Master,14.1,4.0,71.0,4,1,3,98.0,High
+EMP10089,32,Male,Data & Analytics,Junior,Bachelor,12.1,3.3,48.0,6,6,1,98.0,High
+EMP10090,22,Female,Engineering,Mid,Bachelor,0.7,2.6,19.0,4,1,0,51.8,Medium
+EMP10091,29,Male,Operations,Junior,Bachelor,10.0,3.4,7.0,0,0,2,31.1,Low
+EMP10092,32,Female,HR,Mid,MBA,8.0,3.5,11.0,1,0,1,17.4,Low
+EMP10093,32,Male,Sales,Senior,Bachelor,10.3,3.5,18.0,3,1,2,45.6,Medium
+EMP10094,22,Male,HR,Senior,Master,0.2,4.0,11.0,3,1,1,58.8,Medium
+EMP10095,25,Male,Marketing,Junior,Master,0.9,4.1,12.0,2,0,1,36.7,Medium
+EMP10096,30,Female,Marketing,Junior,Master,9.9,3.0,43.0,2,2,0,52.6,Medium
+EMP10097,34,Female,Data & Analytics,Junior,MBA,16.6,3.0,30.0,7,4,0,88.5,High
+EMP10098,22,Female,Engineering,Senior,Diploma,0.0,2.7,21.0,2,3,2,46.3,Medium
+EMP10099,30,Male,Engineering,Senior,Bachelor,9.0,3.9,49.0,6,3,0,98.0,High
+EMP10100,31,Female,Engineering,Junior,MBA,9.2,4.4,32.0,4,1,0,55.9,Medium
+EMP10101,36,Female,Sales,Manager,MBA,12.6,3.2,8.0,3,0,1,31.3,Low
+EMP10102,35,Male,Product,Junior,Master,9.4,3.2,29.0,4,0,1,62.9,Medium
+EMP10103,34,Female,Marketing,Mid,Diploma,10.6,4.4,0.0,2,0,0,5.0,Low
+EMP10104,26,Female,Customer Success,Senior,Bachelor,1.2,3.8,24.0,2,1,0,39.0,Medium
+EMP10105,22,Female,Engineering,Lead,Bachelor,3.4,3.7,24.0,1,0,1,33.2,Low
+EMP10106,28,Female,Data & Analytics,Senior,MBA,5.8,2.6,55.0,8,4,1,98.0,High
+EMP10107,37,Male,HR,Senior,Bachelor,14.3,3.9,,4,4,2,98.0,High
+EMP10108,39,Male,Engineering,Mid,MBA,18.8,2.7,59.0,6,3,1,97.4,High
+EMP10109,35,Female,Engineering,Senior,PhD,10.8,2.6,70.0,5,2,3,98.0,High
+EMP10110,33,Male,Product,Junior,Bachelor,9.5,3.2,13.0,6,1,1,46.2,Medium
+EMP10111,33,Female,Engineering,Lead,PhD,11.1,3.0,35.0,6,1,1,75.8,High
+EMP10112,27,Female,IT Support,Mid,Bachelor,7.1,3.2,11.0,1,0,0,12.8,Low
+EMP10113,30,Female,Finance,Senior,Master,9.0,2.4,29.0,2,1,1,41.9,Medium
+EMP10114,41,Other,Sales,Mid,Master,19.5,4.1,47.0,5,2,1,91.3,High
+EMP10115,25,Male,Customer Success,Senior,Diploma,3.2,4.2,4.0,5,2,0,42.6,Medium
+EMP10116,40,Male,Finance,Mid,Bachelor,18.8,2.0,45.0,6,3,2,98.0,High
+EMP10117,29,Male,Engineering,Senior,Master,7.4,4.1,50.0,4,2,1,80.3,High
+EMP10118,38,Male,Customer Success,Junior,Master,13.9,2.8,,2,2,2,98.0,High
+EMP10119,22,Male,Marketing,Junior,Master,0.1,4.0,46.0,9,5,0,98.0,High
+EMP10120,34,Male,Finance,Junior,Master,9.9,3.4,14.0,4,1,0,35.2,Medium
+EMP10121,26,Female,Customer Success,Junior,Bachelor,4.2,3.4,2.0,1,1,2,9.3,Low
+EMP10122,22,Female,Product,Lead,Bachelor,0.0,3.3,2.0,1,0,1,10.1,Low
+EMP10123,32,Male,Engineering,Junior,Bachelor,15.1,4.2,18.0,6,2,1,69.6,High
+EMP10124,37,Male,Engineering,Manager,MBA,14.9,2.5,29.0,8,1,1,80.9,High
+EMP10125,25,Female,Data & Analytics,Mid,Bachelor,0.2,3.8,54.0,7,4,1,98.0,High
+EMP10126,22,Male,Finance,Junior,Bachelor,0.0,4.2,41.0,6,4,1,98.0,High
+EMP10127,30,Male,Customer Success,Senior,Diploma,9.0,3.9,18.0,2,0,0,45.0,Medium
+EMP10128,30,Male,Engineering,Senior,Bachelor,11.3,5.0,12.0,2,0,1,24.5,Low
+EMP10129,34,Female,Marketing,Mid,Diploma,10.8,3.0,4.0,5,1,1,47.4,Medium
+EMP10130,36,Male,Data & Analytics,Mid,Master,10.8,4.1,35.0,11,4,2,98.0,High
+EMP10131,30,Female,Engineering,Senior,MBA,9.6,3.3,20.0,2,0,1,41.8,Medium
+EMP10132,42,Male,Engineering,Junior,Bachelor,17.2,4.3,25.0,3,2,0,79.8,High
+EMP10133,32,Male,Product,Manager,Bachelor,9.1,3.4,1.0,0,0,1,5.0,Low
+EMP10134,28,Male,IT Support,Manager,Master,5.5,3.1,16.0,2,1,0,42.2,Medium
+EMP10135,22,Male,Product,Senior,MBA,0.0,4.3,4.0,4,1,0,48.7,Medium
+EMP10136,29,Female,Marketing,Junior,Master,8.4,3.1,27.0,2,2,0,38.5,Medium
+EMP10137,28,Female,Operations,Senior,Bachelor,4.6,2.4,11.0,2,3,1,52.3,Medium
+EMP10138,36,Female,Data & Analytics,Junior,MBA,13.5,3.0,37.0,6,3,0,80.1,High
+EMP10139,33,Male,IT Support,Junior,MBA,11.0,3.8,10.0,3,2,1,48.1,Medium
+EMP10140,23,Female,IT Support,Mid,Master,1.3,4.4,64.0,4,1,3,89.0,High
+EMP10141,32,Female,Engineering,Mid,MBA,10.2,3.5,16.0,3,1,1,43.6,Medium
+EMP10142,35,Female,Marketing,Lead,MBA,13.9,4.3,,1,1,0,45.9,Medium
+EMP10143,40,Male,Product,Senior,Master,19.7,2.4,32.0,6,2,0,74.2,High
+EMP10144,36,Male,Product,Senior,Bachelor,14.8,3.1,15.0,4,0,1,37.4,Medium
+EMP10145,35,Male,Engineering,Mid,Master,13.9,3.2,68.0,6,2,3,98.0,High
+EMP10146,31,Female,Sales,Mid,Bachelor,5.8,3.3,9.0,2,0,0,5.0,Low
+EMP10147,33,Male,Marketing,Mid,Bachelor,11.1,3.5,11.0,6,2,1,54.9,Medium
+EMP10148,38,Male,Engineering,Manager,Bachelor,17.0,3.9,14.0,3,0,1,56.2,Medium
+EMP10149,23,Female,Engineering,Junior,Bachelor,2.5,3.1,29.0,4,0,1,48.6,Medium
+EMP10150,28,Female,Customer Success,Lead,Bachelor,4.6,3.5,6.0,2,0,2,25.0,Low
+EMP10151,26,Female,Engineering,Mid,Bachelor,2.7,3.4,15.0,6,3,1,73.3,High
+EMP10152,33,Male,Engineering,Mid,MBA,9.9,2.8,26.0,3,1,2,65.6,High
+EMP10153,38,Female,Marketing,Senior,Diploma,17.1,3.3,14.0,2,1,0,52.7,Medium
+EMP10154,27,Male,IT Support,Mid,Bachelor,7.1,3.3,1.0,5,2,1,45.6,Medium
+EMP10155,22,Male,Engineering,Lead,Diploma,0.0,3.3,34.0,5,2,1,66.6,High
+EMP10156,28,Male,Operations,Lead,Master,7.8,3.4,26.0,2,1,0,39.6,Medium
+EMP10157,36,Male,HR,Mid,Bachelor,14.2,3.5,4.0,6,2,1,73.2,High
+EMP10158,34,Male,Engineering,Mid,Bachelor,11.8,3.1,23.0,1,1,0,36.6,Medium
+EMP10159,33,Female,Operations,Mid,Master,10.6,4.3,31.0,6,1,0,94.5,High
+EMP10160,29,Male,Data & Analytics,Lead,MBA,8.5,2.6,39.0,5,5,0,89.7,High
+EMP10161,23,Female,Sales,Junior,Master,1.7,2.9,17.0,3,3,1,77.4,High
+EMP10162,34,Male,Sales,Senior,Bachelor,16.6,5.0,7.0,2,1,2,34.4,Low
+EMP10163,25,Male,Marketing,Senior,Bachelor,1.3,2.7,17.0,3,0,1,19.1,Low
+EMP10164,44,Male,Engineering,Senior,Bachelor,23.0,2.5,62.0,7,3,2,98.0,High
+EMP10165,34,Male,Finance,Junior,Bachelor,10.9,3.9,20.0,2,0,0,47.1,Medium
+EMP10166,27,Female,Product,Senior,Bachelor,3.3,1.9,1.0,8,3,2,67.9,High
+EMP10167,27,Male,Engineering,Lead,Bachelor,5.0,3.2,23.0,1,0,1,24.8,Low
+EMP10168,30,Male,Engineering,Junior,MBA,8.3,4.9,52.0,9,2,2,98.0,High
+EMP10169,29,Male,Sales,Junior,Diploma,12.8,2.3,2.0,3,0,1,36.7,Medium
+EMP10170,37,Male,Operations,Manager,Bachelor,14.6,2.0,81.0,3,2,1,87.4,High
+EMP10171,32,Female,Engineering,Junior,PhD,7.7,2.4,81.0,4,2,2,95.2,High
+EMP10172,26,Male,Marketing,Lead,Bachelor,4.5,4.0,1.0,2,1,2,44.8,Medium
+EMP10173,42,Female,Engineering,Mid,Master,15.9,4.2,69.0,6,3,1,95.4,High
+EMP10174,31,Female,Sales,Junior,Bachelor,8.8,3.0,8.0,5,2,1,68.8,High
+EMP10175,35,Female,Engineering,Lead,Master,13.0,3.9,54.0,3,1,3,92.9,High
+EMP10176,27,Female,Operations,Mid,Diploma,6.6,4.4,10.0,1,0,0,5.0,Low
+EMP10177,33,Male,Data & Analytics,Mid,Master,12.9,4.7,43.0,7,4,2,98.0,High
+EMP10178,32,Female,IT Support,Mid,Bachelor,9.0,3.2,18.0,3,0,2,21.3,Low
+EMP10179,22,Female,Engineering,Mid,Master,0.0,1.8,47.0,5,2,1,63.4,Medium
+EMP10180,43,Male,Product,Junior,Bachelor,19.5,2.8,1.0,4,0,0,24.8,Low
+EMP10181,38,Male,Engineering,Mid,PhD,13.7,3.1,43.0,6,3,0,73.7,High
+EMP10182,28,Male,IT Support,Manager,Master,6.6,3.2,12.0,2,1,0,58.3,Medium
+EMP10183,24,Female,Customer Success,Mid,Bachelor,0.0,3.3,,2,2,1,48.9,Medium
+EMP10184,33,Female,Engineering,Senior,Master,10.2,4.2,28.0,4,1,2,82.5,High
+EMP10185,31,Male,Operations,Mid,Master,7.0,4.3,19.0,2,2,1,48.9,Medium
+EMP10186,33,Male,Finance,Senior,Bachelor,12.1,3.3,7.0,1,0,0,18.9,Low
+EMP10187,32,Male,Sales,Junior,Master,13.6,4.2,10.0,3,0,0,51.9,Medium
+EMP10188,34,Male,Marketing,Manager,Bachelor,9.4,3.7,3.0,7,1,1,62.5,Medium
+EMP10189,39,Other,Engineering,Mid,Master,13.3,3.4,21.0,4,1,1,62.9,Medium
+EMP10190,34,Male,Engineering,Junior,MBA,11.8,4.0,23.0,3,0,2,40.1,Medium
+EMP10191,24,Male,Customer Success,Junior,MBA,2.0,3.5,,7,2,2,92.2,High
+EMP10192,39,Female,Customer Success,Junior,Master,17.4,4.8,10.0,1,0,1,33.5,Low
+EMP10193,40,Female,Sales,Mid,Master,17.1,2.4,61.0,3,1,2,87.3,High
+EMP10194,49,Male,Product,Mid,Bachelor,26.6,3.0,24.0,1,1,1,34.4,Low
+EMP10195,24,Female,Product,Lead,MBA,2.7,3.3,18.0,4,1,1,54.1,Medium
+EMP10196,32,Male,Operations,Mid,Bachelor,12.1,3.7,19.0,2,0,2,28.1,Low
+EMP10197,22,Male,Customer Success,Junior,Master,0.0,4.3,40.0,5,2,1,78.1,High
+EMP10198,34,Male,Customer Success,Senior,Bachelor,11.3,3.4,2.0,3,0,0,7.7,Low
+EMP10199,27,Male,HR,Senior,Bachelor,5.4,2.4,13.0,2,1,0,46.3,Medium
+EMP10200,42,Male,Sales,Junior,Master,18.2,4.0,29.0,0,0,0,28.6,Low
+EMP10201,26,Female,Engineering,Junior,Bachelor,7.5,3.9,28.0,2,1,1,41.2,Medium
+EMP10202,22,Female,Engineering,Junior,Master,0.0,2.0,52.0,5,2,1,68.0,High
+EMP10203,28,Other,Customer Success,Senior,Bachelor,5.9,3.4,1.0,2,1,0,9.2,Low
+EMP10204,22,Male,Sales,Senior,Bachelor,1.1,2.3,21.0,0,0,1,27.9,Low
+EMP10205,35,Female,Engineering,Mid,Master,11.8,2.9,34.0,3,2,0,71.9,High
+EMP10206,22,Male,Engineering,Lead,Bachelor,0.0,2.8,21.0,4,0,1,54.1,Medium
+EMP10207,31,Male,Operations,Senior,Bachelor,8.1,4.0,7.0,1,0,1,40.4,Medium
+EMP10208,22,Male,Engineering,Mid,Master,2.1,3.5,37.0,9,2,1,98.0,High
+EMP10209,29,Male,Engineering,Lead,Bachelor,6.3,2.5,52.0,6,5,1,98.0,High
+EMP10210,40,Female,Marketing,Junior,MBA,16.3,4.0,12.0,0,0,0,13.8,Low
+EMP10211,33,Male,Operations,Junior,Bachelor,12.9,2.4,31.0,5,4,0,82.5,High
+EMP10212,25,Male,Operations,Mid,Bachelor,2.3,3.6,9.0,1,1,1,5.0,Low
+EMP10213,30,Female,Engineering,Junior,Master,7.0,2.8,22.0,4,0,1,54.0,Medium
+EMP10214,31,Male,Operations,Mid,Bachelor,9.3,3.1,1.0,2,1,0,26.5,Low
+EMP10215,33,Male,Engineering,Manager,Bachelor,12.5,3.8,13.0,3,0,1,58.0,Medium
+EMP10216,22,Male,Product,Junior,Bachelor,4.8,3.8,9.0,1,0,0,9.6,Low
+EMP10217,34,Female,HR,Junior,Bachelor,13.7,4.3,7.0,5,2,3,75.6,High
+EMP10218,22,Female,Sales,Mid,MBA,2.3,3.3,23.0,2,1,2,36.1,Medium
+EMP10219,27,Male,Customer Success,Manager,Bachelor,4.0,3.6,24.0,0,0,1,27.0,Low
+EMP10220,28,Male,Operations,Mid,MBA,3.9,3.1,1.0,3,2,1,19.9,Low
+EMP10221,34,Male,Sales,Mid,PhD,12.1,3.5,19.0,2,1,1,60.3,Medium
+EMP10222,31,Female,Engineering,Junior,Bachelor,9.2,3.7,18.0,5,1,1,70.4,High
+EMP10223,22,Male,Data & Analytics,Junior,PhD,0.0,3.3,54.0,7,4,2,98.0,High
+EMP10224,25,Male,Engineering,Manager,Bachelor,2.6,2.1,15.0,5,1,2,58.4,Medium
+EMP10225,32,Male,Engineering,Manager,Diploma,10.8,3.6,15.0,6,4,1,81.4,High
+EMP10226,30,Male,IT Support,Junior,Bachelor,8.7,3.7,,3,1,2,69.0,High
+EMP10227,27,Male,Data & Analytics,Manager,Master,6.0,2.9,62.0,9,7,3,98.0,High
+EMP10228,28,Female,Customer Success,Senior,Master,6.6,2.5,12.0,1,1,1,25.0,Low
+EMP10229,35,Male,Sales,Lead,Bachelor,12.0,4.4,9.0,3,3,1,68.9,High
+EMP10230,27,Male,Finance,Mid,Master,4.0,3.7,16.0,2,1,0,32.1,Low
+EMP10231,30,Female,Marketing,Mid,Master,5.6,3.2,36.0,6,1,0,96.8,High
+EMP10232,44,Female,Sales,Mid,Bachelor,25.6,2.6,13.0,1,1,0,31.6,Low
+EMP10233,22,Male,Marketing,Senior,Bachelor,0.0,2.8,2.0,5,1,1,43.0,Medium
+EMP10234,22,Male,Engineering,Junior,Master,0.0,4.3,44.0,6,2,1,92.1,High
+EMP10235,35,Male,Operations,Junior,Master,11.1,3.5,17.0,1,1,3,57.3,Medium
+EMP10236,26,Female,Product,Mid,Diploma,9.9,3.0,5.0,1,1,1,28.4,Low
+EMP10237,29,Male,Engineering,Senior,MBA,4.9,3.8,20.0,4,0,1,52.3,Medium
+EMP10238,26,Female,Sales,Junior,Diploma,3.1,2.8,12.0,4,0,0,35.2,Medium
+EMP10239,29,Female,Engineering,Senior,Master,7.8,4.5,28.0,3,0,1,39.9,Medium
+EMP10240,40,Male,IT Support,Manager,Bachelor,19.2,4.3,5.0,1,2,1,27.3,Low
+EMP10241,35,Male,IT Support,Junior,Bachelor,14.9,3.1,9.0,2,0,1,38.9,Medium
+EMP10242,36,Male,Customer Success,Senior,MBA,17.6,3.0,0.0,6,2,0,71.4,High
+EMP10243,22,Male,Data & Analytics,Mid,Master,1.0,1.6,60.0,8,6,2,98.0,High
+EMP10244,24,Male,Engineering,Lead,Bachelor,0.0,2.4,15.0,5,1,1,32.8,Low
+EMP10245,22,Female,IT Support,Junior,Bachelor,0.0,2.5,1.0,0,1,1,5.0,Low
+EMP10246,26,Female,Data & Analytics,Senior,Diploma,4.6,3.5,44.0,8,4,2,98.0,High
+EMP10247,36,Male,IT Support,Lead,Master,18.1,3.2,35.0,4,0,2,75.2,High
+EMP10248,34,Female,IT Support,Manager,Bachelor,9.2,2.5,30.0,4,1,2,52.0,Medium
+EMP10249,29,Male,Customer Success,Senior,Master,9.4,3.2,20.0,0,0,1,53.0,Medium
+EMP10250,30,Male,Product,Mid,Bachelor,8.4,3.8,4.0,3,1,2,38.2,Medium
+EMP10251,26,Male,Data & Analytics,Senior,Bachelor,5.7,3.8,49.0,7,5,1,98.0,High
+EMP10252,32,Female,Customer Success,Lead,Bachelor,9.8,2.1,22.0,1,2,0,48.9,Medium
+EMP10253,35,Female,Product,Mid,Bachelor,11.3,3.3,5.0,3,0,1,20.4,Low
+EMP10254,22,Female,Engineering,Junior,MBA,1.5,2.4,54.0,5,2,1,79.4,High
+EMP10255,32,Male,Sales,Manager,Bachelor,11.3,4.0,2.0,3,0,0,15.7,Low
+EMP10256,36,Male,IT Support,Senior,MBA,15.9,3.9,73.0,4,1,1,77.7,High
+EMP10257,28,Male,Operations,Senior,MBA,6.0,2.8,35.0,4,2,0,60.4,Medium
+EMP10258,35,Male,Sales,Junior,Bachelor,11.8,2.9,21.0,4,1,1,39.7,Medium
+EMP10259,47,Female,Engineering,Senior,Master,21.9,3.1,70.0,6,3,2,98.0,High
+EMP10260,30,Female,Sales,Mid,Master,9.6,1.8,31.0,5,1,0,81.4,High
+EMP10261,33,Female,IT Support,Senior,PhD,11.8,3.6,19.0,6,2,1,79.1,High
+EMP10262,26,Male,Engineering,Junior,Bachelor,2.1,3.2,23.0,3,2,1,47.8,Medium
+EMP10263,32,Male,Marketing,Senior,Master,8.9,4.1,9.0,5,1,2,49.5,Medium
+EMP10264,33,Male,Customer Success,Manager,Master,10.1,2.6,17.0,3,2,1,47.0,Medium
+EMP10265,32,Male,HR,Junior,Bachelor,7.0,3.0,24.0,0,0,1,53.0,Medium
+EMP10266,24,Male,Operations,Manager,Bachelor,0.4,2.3,9.0,1,1,0,7.6,Low
+EMP10267,32,Female,Operations,Mid,Master,7.7,2.7,15.0,2,1,0,33.1,Low
+EMP10268,39,Female,Product,Lead,Master,16.2,2.6,24.0,4,0,0,51.0,Medium
+EMP10269,33,Male,Product,Senior,Bachelor,9.5,4.1,37.0,4,0,0,69.9,High
+EMP10270,36,Male,Finance,Mid,Master,10.7,2.9,9.0,6,5,3,88.0,High
+EMP10271,29,Male,Finance,Senior,Bachelor,11.0,3.5,9.0,3,0,0,18.4,Low
+EMP10272,35,Male,Customer Success,Lead,Master,15.5,3.1,11.0,4,0,0,40.5,Medium
+EMP10273,32,Female,Customer Success,Mid,Bachelor,8.4,2.5,21.0,7,1,0,77.9,High
+EMP10274,25,Male,Marketing,Mid,PhD,3.5,3.3,17.0,3,2,1,47.7,Medium
+EMP10275,32,Male,Marketing,Senior,Bachelor,10.8,3.8,20.0,3,2,0,41.5,Medium
+EMP10276,25,Male,Finance,Senior,Bachelor,5.4,2.6,6.0,1,0,1,20.5,Low
+EMP10277,27,Female,Sales,Senior,Bachelor,3.4,4.0,4.0,3,1,0,12.1,Low
+EMP10278,32,Male,Operations,Senior,Bachelor,12.2,2.8,50.0,4,2,0,73.4,High
+EMP10279,32,Male,Finance,Mid,Master,8.9,3.1,8.0,4,0,0,46.9,Medium
+EMP10280,23,Male,Customer Success,Senior,Bachelor,0.0,3.8,10.0,4,2,1,61.4,Medium
+EMP10281,37,Female,Product,Junior,MBA,16.4,2.9,0.0,1,1,0,19.2,Low
+EMP10282,34,Female,Data & Analytics,Mid,Bachelor,14.6,3.4,37.0,9,3,1,98.0,High
+EMP10283,26,Male,Engineering,Junior,Bachelor,9.2,3.2,25.0,5,2,1,91.2,High
+EMP10284,22,Female,Sales,Mid,Bachelor,0.0,3.5,7.0,2,1,1,39.5,Medium
+EMP10285,30,Female,Engineering,Mid,Bachelor,9.4,1.7,15.0,6,1,0,34.1,Low
+EMP10286,28,Female,Data & Analytics,Mid,Bachelor,5.2,2.1,34.0,6,4,0,61.8,Medium
+EMP10287,31,Female,Marketing,Senior,Bachelor,10.6,3.8,20.0,3,2,0,68.1,High
+EMP10288,28,Female,Product,Mid,Master,3.1,4.1,35.0,3,1,1,61.3,Medium
+EMP10289,22,Male,Sales,Mid,Bachelor,0.0,2.8,14.0,2,2,1,61.4,Medium
+EMP10290,28,Female,Engineering,Junior,Master,4.4,3.2,36.0,5,3,1,65.0,High
+EMP10291,29,Male,Engineering,Mid,Master,7.2,3.6,24.0,2,1,1,44.1,Medium
+EMP10292,34,Female,Finance,Junior,Bachelor,10.7,3.9,6.0,0,0,1,30.9,Low
+EMP10293,26,Male,Data & Analytics,Junior,Master,5.3,2.0,36.0,6,4,1,81.9,High
+EMP10294,41,Female,Engineering,Senior,Diploma,21.1,2.8,17.0,4,0,0,54.7,Medium
+EMP10295,22,Female,Marketing,Senior,Master,1.2,3.2,13.0,5,1,1,49.1,Medium
+EMP10296,38,Male,HR,Senior,Master,19.2,3.9,21.0,3,1,0,48.9,Medium
+EMP10297,29,Female,Engineering,Mid,Bachelor,7.8,5.0,27.0,5,2,1,58.6,Medium
+EMP10298,36,Male,Sales,Mid,MBA,11.6,3.2,52.0,3,2,1,81.0,High
+EMP10299,31,Female,Engineering,Lead,MBA,11.7,2.4,16.0,2,1,0,60.9,Medium
+EMP10300,37,Male,Engineering,Mid,Master,13.8,3.7,38.0,6,5,2,98.0,High
+EMP10301,28,Male,Marketing,Mid,Diploma,7.8,4.3,31.0,7,2,1,74.7,High
+EMP10302,24,Female,Marketing,Junior,Bachelor,5.1,3.5,15.0,6,3,0,83.9,High
+EMP10303,39,Male,Sales,Mid,Bachelor,17.9,2.8,5.0,3,1,0,25.6,Low
+EMP10304,30,Female,Operations,Mid,MBA,5.0,4.1,5.0,1,2,1,55.4,Medium
+EMP10305,32,Male,IT Support,Mid,MBA,8.2,3.9,1.0,2,0,2,13.9,Low
+EMP10306,38,Male,Marketing,Mid,Bachelor,18.6,2.7,7.0,1,2,1,41.1,Medium
+EMP10307,24,Male,Product,Mid,Bachelor,1.7,3.7,25.0,2,1,2,68.4,High
+EMP10308,34,Male,Finance,Senior,Bachelor,12.2,4.1,1.0,1,2,0,18.9,Low
+EMP10309,27,Male,Engineering,Senior,Bachelor,6.5,4.2,16.0,4,0,1,45.8,Medium
+EMP10310,30,Male,Data & Analytics,Senior,MBA,9.4,3.4,47.0,5,5,1,98.0,High
+EMP10311,31,Male,Engineering,Senior,Master,9.6,3.1,,6,5,1,81.6,High
+EMP10312,22,Male,Engineering,Manager,Bachelor,0.0,4.3,23.0,5,3,0,78.8,High
+EMP10313,26,Female,IT Support,Junior,Bachelor,3.4,2.6,22.0,3,0,1,38.7,Medium
+EMP10314,39,Female,Finance,Junior,Bachelor,18.7,3.7,9.0,1,0,1,45.2,Medium
+EMP10315,36,Male,Operations,Junior,Bachelor,15.1,2.4,3.0,1,1,1,16.7,Low
+EMP10316,30,Female,Data & Analytics,Senior,Master,7.5,4.1,42.0,9,4,1,98.0,High
+EMP10317,32,Male,Engineering,Lead,Diploma,12.2,3.2,28.0,3,1,1,48.2,Medium
+EMP10318,29,Female,Engineering,Junior,MBA,6.7,4.3,65.0,5,4,2,98.0,High
+EMP10319,39,Female,Engineering,Manager,Bachelor,15.3,3.7,13.0,2,1,0,33.8,Low
+EMP10320,29,Female,Marketing,Junior,PhD,5.5,2.5,28.0,2,1,0,35.5,Medium
+EMP10321,32,Male,Operations,Manager,MBA,8.0,4.4,7.0,2,0,1,5.3,Low
+EMP10322,37,Female,Operations,Mid,MBA,14.5,4.5,13.0,3,2,2,58.1,Medium
+EMP10323,26,Male,Engineering,Junior,Master,6.5,4.0,20.0,3,2,0,53.3,Medium
+EMP10324,40,Other,IT Support,Mid,Bachelor,16.4,2.9,7.0,2,1,1,33.5,Low
+EMP10325,22,Male,HR,Mid,Bachelor,0.4,3.2,31.0,6,1,0,66.3,High
+EMP10326,40,Female,Sales,Mid,Bachelor,16.7,3.5,15.0,2,0,0,32.1,Low
+EMP10327,28,Female,Sales,Mid,Bachelor,5.5,2.9,11.0,4,1,1,28.4,Low
+EMP10328,29,Female,Data & Analytics,Senior,Bachelor,4.0,4.6,31.0,5,4,1,83.3,High
+EMP10329,22,Male,Engineering,Mid,Master,0.0,3.5,26.0,1,0,0,29.6,Low
+EMP10330,28,Female,Product,Mid,Master,5.6,1.5,17.0,1,0,1,21.9,Low
+EMP10331,24,Male,HR,Senior,Master,3.1,3.6,40.0,5,3,1,66.3,High
+EMP10332,27,Female,Engineering,Senior,Bachelor,5.4,3.2,74.0,8,3,3,98.0,High
+EMP10333,30,Male,Engineering,Mid,Diploma,5.6,3.3,22.0,2,1,0,26.9,Low
+EMP10334,36,Male,Engineering,Mid,Diploma,16.2,3.1,21.0,3,1,1,36.1,Medium
+EMP10335,32,Male,Engineering,Junior,MBA,10.4,4.0,46.0,5,3,1,92.2,High
+EMP10336,32,Male,Customer Success,Junior,Diploma,10.4,4.2,10.0,0,2,0,26.4,Low
+EMP10337,24,Male,Operations,Senior,Master,2.0,3.6,22.0,0,0,1,33.5,Low
+EMP10338,25,Male,Data & Analytics,Junior,Diploma,2.0,3.2,30.0,3,2,1,69.9,High
+EMP10339,41,Male,Engineering,Mid,Bachelor,19.4,3.4,36.0,4,1,0,71.8,High
+EMP10340,26,Female,Marketing,Senior,Bachelor,5.0,3.4,14.0,2,0,2,36.2,Medium
+EMP10341,40,Female,Data & Analytics,Junior,Bachelor,14.5,2.8,55.0,6,4,2,98.0,High
+EMP10342,29,Male,Engineering,Mid,Bachelor,5.9,3.8,39.0,7,2,1,69.5,High
+EMP10343,31,Male,Data & Analytics,Mid,Bachelor,8.5,3.7,29.0,9,4,1,98.0,High
+EMP10344,37,Male,Data & Analytics,Manager,Master,15.5,4.5,56.0,6,4,1,98.0,High
+EMP10345,38,Male,Sales,Mid,MBA,18.4,4.3,29.0,3,0,1,76.7,High
+EMP10346,30,Female,Sales,Senior,Master,6.5,2.9,,2,0,0,40.7,Medium
+EMP10347,28,Female,Engineering,Mid,Bachelor,5.0,4.0,15.0,2,1,2,42.5,Medium
+EMP10348,30,Male,Data & Analytics,Junior,MBA,7.0,2.7,25.0,7,4,0,85.2,High
+EMP10349,33,Male,Sales,Senior,Master,9.4,3.9,19.0,1,2,0,54.8,Medium
+EMP10350,36,Male,Marketing,Manager,Bachelor,13.3,3.0,8.0,0,1,1,5.0,Low
+EMP10351,31,Female,Customer Success,Senior,Master,10.5,2.7,23.0,3,1,0,42.7,Medium
+EMP10352,34,Female,Operations,Senior,Bachelor,9.9,3.6,4.0,1,0,1,41.7,Medium
+EMP10353,40,Male,Engineering,Lead,Bachelor,18.9,1.5,47.0,5,5,1,98.0,High
+EMP10354,33,Male,Engineering,Junior,PhD,7.6,2.2,32.0,7,1,2,68.9,High
+EMP10355,32,Female,Sales,Junior,Bachelor,8.9,3.3,5.0,3,1,1,41.5,Medium
+EMP10356,22,Female,Engineering,Senior,Master,0.0,3.5,32.0,5,1,0,47.3,Medium
+EMP10357,22,Male,Sales,Mid,PhD,3.3,3.1,27.0,5,2,0,58.4,Medium
+EMP10358,33,Male,IT Support,Lead,Master,10.5,2.3,12.0,2,2,0,41.8,Medium
+EMP10359,30,Male,Sales,Lead,Bachelor,3.6,2.8,6.0,1,0,1,25.1,Low
+EMP10360,27,Male,Data & Analytics,Mid,Bachelor,1.0,3.7,28.0,7,4,1,98.0,High
+EMP10361,32,Male,Sales,Junior,Bachelor,10.1,3.8,23.0,4,1,0,66.5,High
+EMP10362,30,Male,Data & Analytics,Senior,Master,9.2,3.4,,9,4,1,98.0,High
+EMP10363,37,Female,Marketing,Mid,Bachelor,15.8,4.2,11.0,5,2,0,58.0,Medium
+EMP10364,31,Male,IT Support,Lead,Bachelor,9.3,3.7,23.0,3,1,0,36.1,Medium
+EMP10365,26,Female,Data & Analytics,Mid,Diploma,6.3,2.9,49.0,5,5,0,93.7,High
+EMP10366,36,Male,IT Support,Senior,Master,12.9,3.2,11.0,0,0,1,12.3,Low
+EMP10367,29,Male,Customer Success,Junior,Bachelor,8.8,2.4,61.0,6,2,1,98.0,High
+EMP10368,34,Female,Engineering,Senior,Master,8.7,3.3,51.0,10,3,2,98.0,High
+EMP10369,28,Male,Engineering,Mid,Master,4.2,4.2,24.0,2,1,1,59.6,Medium
+EMP10370,27,Female,Engineering,Mid,Bachelor,1.4,3.9,16.0,1,2,0,22.5,Low
+EMP10371,31,Male,Engineering,Junior,Bachelor,8.5,4.4,14.0,2,0,1,33.0,Low
+EMP10372,31,Male,Engineering,Senior,MBA,8.9,3.2,15.0,2,1,1,25.9,Low
+EMP10373,33,Female,Operations,Lead,Master,11.2,4.3,33.0,5,1,1,56.1,Medium
+EMP10374,29,Male,Engineering,Junior,Master,7.1,3.3,31.0,4,1,1,52.4,Medium
+EMP10375,22,Female,Product,Junior,Bachelor,0.0,4.4,27.0,2,2,0,53.2,Medium
+EMP10376,28,Male,Customer Success,Junior,Bachelor,5.6,3.4,25.0,2,1,2,57.1,Medium
+EMP10377,35,Male,Engineering,Senior,Bachelor,10.0,3.9,29.0,1,1,1,54.0,Medium
+EMP10378,29,Male,Finance,Senior,Bachelor,9.7,4.4,21.0,6,3,1,86.8,High
+EMP10379,29,Male,Product,Mid,Bachelor,6.4,3.3,0.0,1,1,2,18.2,Low
+EMP10380,36,Female,Engineering,Junior,Bachelor,13.0,3.6,19.0,9,1,1,93.7,High
+EMP10381,26,Female,Operations,Mid,MBA,7.2,4.3,18.0,3,1,1,57.9,Medium
+EMP10382,22,Male,Sales,Mid,Diploma,0.0,3.3,0.0,3,1,1,26.3,Low
+EMP10383,30,Male,Customer Success,Mid,MBA,5.7,2.5,1.0,0,1,1,12.8,Low
+EMP10384,28,Female,HR,Manager,MBA,3.8,4.9,34.0,4,1,1,56.6,Medium
+EMP10385,25,Female,Finance,Junior,Bachelor,2.9,3.1,21.0,1,1,0,16.0,Low
+EMP10386,29,Male,Product,Senior,Diploma,7.9,3.5,6.0,1,1,0,31.5,Low
+EMP10387,33,Male,Engineering,Mid,Bachelor,12.5,4.2,33.0,5,1,1,80.2,High
+EMP10388,30,Male,HR,Mid,Diploma,13.1,3.0,28.0,1,0,0,21.9,Low
+EMP10389,32,Female,Finance,Senior,Diploma,5.5,2.7,7.0,1,1,0,7.0,Low
+EMP10390,41,Male,IT Support,Senior,Master,20.2,3.6,9.0,4,2,1,45.3,Medium
+EMP10391,28,Male,Data & Analytics,Manager,Diploma,4.9,2.1,74.0,9,5,1,98.0,High
+EMP10392,32,Female,Data & Analytics,Junior,Master,8.8,3.2,41.0,5,4,0,71.1,High
+EMP10393,27,Male,HR,Junior,Bachelor,3.8,3.6,2.0,9,2,1,84.7,High
+EMP10394,25,Male,Product,Senior,Bachelor,1.2,3.2,12.0,2,0,1,41.0,Medium
+EMP10395,27,Male,IT Support,Mid,Master,8.4,2.3,34.0,4,1,1,66.0,High
+EMP10396,28,Male,Customer Success,Mid,Bachelor,7.7,4.5,5.0,1,0,1,32.8,Low
+EMP10397,33,Male,Data & Analytics,Junior,Master,11.0,3.5,39.0,7,6,1,98.0,High
+EMP10398,45,Male,HR,Junior,Diploma,25.7,4.4,5.0,2,2,1,52.8,Medium
+EMP10399,26,Male,HR,Lead,Bachelor,1.0,3.2,86.0,5,4,2,98.0,High
+EMP10400,28,Male,Engineering,Junior,MBA,3.3,2.8,16.0,1,1,1,49.3,Medium
+EMP10401,30,Female,Customer Success,Mid,PhD,3.6,3.6,30.0,1,1,2,43.2,Medium
+EMP10402,33,Female,Marketing,Junior,Diploma,9.6,3.2,47.0,4,2,0,72.3,High
+EMP10403,32,Male,Finance,Mid,Diploma,10.3,2.6,3.0,3,1,0,60.2,Medium
+EMP10404,38,Male,Product,Junior,Master,16.2,4.4,72.0,4,2,1,98.0,High
+EMP10405,22,Male,Customer Success,Mid,Diploma,0.3,3.0,53.0,3,4,2,98.0,High
+EMP10406,22,Male,Data & Analytics,Junior,MBA,0.0,2.1,64.0,8,4,1,98.0,High
+EMP10407,28,Male,Engineering,Senior,Bachelor,7.6,4.3,16.0,2,1,1,26.0,Low
+EMP10408,37,Female,Customer Success,Junior,Master,15.5,3.0,26.0,4,0,1,40.4,Medium
+EMP10409,22,Male,Engineering,Mid,Master,1.5,3.0,46.0,10,3,1,98.0,High
+EMP10410,22,Male,Product,Lead,Bachelor,0.0,2.2,77.0,3,1,1,89.9,High
+EMP10411,34,Male,IT Support,Senior,Master,12.6,4.6,12.0,2,1,1,41.3,Medium
+EMP10412,32,Female,IT Support,Mid,Master,7.6,2.5,34.0,7,1,0,64.6,Medium
+EMP10413,24,Male,Sales,Mid,Bachelor,1.2,3.4,7.0,3,0,1,33.9,Low
+EMP10414,25,Female,Sales,Mid,Master,4.1,4.0,11.0,3,3,1,60.0,Medium
+EMP10415,25,Male,Data & Analytics,Senior,MBA,3.2,3.7,35.0,9,6,0,98.0,High
+EMP10416,31,Female,Product,Manager,Master,7.3,3.4,36.0,4,0,2,75.3,High
+EMP10417,27,Female,Product,Senior,Bachelor,5.0,2.2,11.0,3,1,0,23.0,Low
+EMP10418,33,Male,Operations,Mid,Bachelor,7.9,2.8,14.0,3,0,3,34.0,Low
+EMP10419,22,Male,HR,Senior,Bachelor,2.3,3.5,96.0,4,4,1,98.0,High
+EMP10420,25,Male,Finance,Mid,Diploma,2.6,2.8,9.0,5,1,0,67.8,High
+EMP10421,24,Male,Finance,Junior,Bachelor,4.2,3.5,17.0,6,1,0,65.1,High
+EMP10422,29,Female,Engineering,Mid,Master,5.9,3.9,28.0,5,1,0,74.6,High
+EMP10423,27,Female,Marketing,Manager,Bachelor,4.0,4.1,9.0,1,1,1,29.6,Low
+EMP10424,35,Female,Engineering,Junior,Bachelor,11.5,2.5,33.0,6,1,1,74.8,High
+EMP10425,22,Female,Marketing,Senior,MBA,1.8,4.9,50.0,3,2,1,79.8,High
+EMP10426,31,Male,Data & Analytics,Junior,Master,7.6,3.9,47.0,8,6,0,98.0,High
+EMP10427,34,Male,Customer Success,Mid,Bachelor,13.3,3.4,26.0,1,2,1,67.7,High
+EMP10428,42,Female,Product,Junior,Bachelor,19.2,4.2,2.0,3,1,1,54.3,Medium
+EMP10429,28,Male,Engineering,Mid,Bachelor,2.0,5.0,16.0,3,2,1,48.4,Medium
+EMP10430,32,Female,Engineering,Senior,Master,8.9,2.4,33.0,5,1,1,45.8,Medium
+EMP10431,22,Male,HR,Mid,Master,0.0,3.2,8.0,1,1,1,25.9,Low
+EMP10432,22,Male,Sales,Senior,Bachelor,0.1,1.7,5.0,4,1,0,17.7,Low
+EMP10433,36,Other,Engineering,Senior,Bachelor,11.6,3.5,25.0,6,2,1,75.0,High
+EMP10434,30,Male,Engineering,Manager,Bachelor,9.9,3.7,12.0,2,0,1,19.2,Low
+EMP10435,38,Other,Operations,Junior,PhD,15.8,3.4,21.0,1,0,1,49.8,Medium
+EMP10436,22,Female,Engineering,Mid,Diploma,0.0,2.9,25.0,4,2,0,62.8,Medium
+EMP10437,34,Female,Finance,Junior,Bachelor,13.3,2.0,15.0,4,1,0,51.5,Medium
+EMP10438,42,Female,Operations,Manager,MBA,21.9,3.7,47.0,6,2,0,98.0,High
+EMP10439,33,Male,Engineering,Manager,Bachelor,11.0,4.4,31.0,7,2,0,85.2,High
+EMP10440,32,Female,Engineering,Mid,Bachelor,8.5,3.0,22.0,2,0,0,38.8,Medium
+EMP10441,31,Male,IT Support,Lead,MBA,5.5,3.7,48.0,3,1,1,84.7,High
+EMP10442,22,Male,Data & Analytics,Mid,PhD,0.0,2.3,68.0,8,4,2,98.0,High
+EMP10443,39,Female,Data & Analytics,Senior,Diploma,15.8,3.7,29.0,7,3,1,98.0,High
+EMP10444,27,Male,Finance,Junior,Master,5.2,3.1,11.0,2,5,0,44.3,Medium
+EMP10445,34,Male,IT Support,Senior,Bachelor,11.3,2.9,20.0,0,0,2,32.5,Low
+EMP10446,22,Male,IT Support,Junior,MBA,1.4,2.9,15.0,1,1,0,53.5,Medium
+EMP10447,23,Male,HR,Lead,Bachelor,0.0,3.1,28.0,2,0,1,48.6,Medium
+EMP10448,39,Female,Data & Analytics,Senior,Master,16.9,3.7,57.0,8,4,3,98.0,High
+EMP10449,28,Male,Engineering,Senior,Bachelor,8.4,2.5,30.0,1,1,1,46.6,Medium
+EMP10450,39,Female,HR,Junior,Master,17.7,3.1,85.0,3,1,4,98.0,High
+EMP10451,30,Female,Sales,Mid,Bachelor,7.9,3.4,14.0,3,1,1,46.7,Medium
+EMP10452,22,Female,Data & Analytics,Mid,Bachelor,0.0,2.6,27.0,7,5,0,85.6,High
+EMP10453,36,Male,Customer Success,Mid,PhD,12.7,4.7,47.0,5,2,0,88.8,High
+EMP10454,27,Female,Engineering,Junior,Bachelor,3.3,2.8,17.0,4,1,0,49.6,Medium
+EMP10455,35,Male,Marketing,Manager,Master,11.9,2.9,35.0,4,2,0,65.7,High
+EMP10456,31,Female,Engineering,Mid,Bachelor,10.5,2.7,69.0,6,3,2,98.0,High
+EMP10457,22,Male,Data & Analytics,Mid,Bachelor,0.0,4.7,46.0,5,4,0,95.4,High
+EMP10458,31,Female,Engineering,Mid,Bachelor,6.3,3.8,28.0,5,2,1,64.3,Medium
+EMP10459,44,Other,Engineering,Mid,Bachelor,25.5,2.7,23.0,4,0,0,53.8,Medium
+EMP10460,33,Male,Engineering,Senior,MBA,11.6,4.2,20.0,4,0,1,58.6,Medium
+EMP10461,30,Male,Sales,Mid,Bachelor,5.2,3.5,8.0,2,0,2,49.9,Medium
+EMP10462,37,Female,HR,Lead,Diploma,14.1,3.6,18.0,2,0,0,36.3,Medium
+EMP10463,32,Male,Sales,Mid,Master,10.2,3.2,33.0,2,0,1,39.2,Medium
+EMP10464,32,Female,IT Support,Manager,Bachelor,13.4,2.9,20.0,0,1,1,32.7,Low
+EMP10465,24,Male,Data & Analytics,Lead,Master,0.0,3.6,37.0,8,5,0,90.7,High
+EMP10466,32,Male,Product,Junior,Master,12.0,3.0,20.0,6,1,1,72.4,High
+EMP10467,37,Female,Customer Success,Manager,MBA,17.8,4.7,28.0,1,0,0,13.2,Low
+EMP10468,25,Female,Engineering,Junior,Bachelor,1.7,2.5,24.0,2,2,1,61.0,Medium
+EMP10469,39,Female,IT Support,Senior,Bachelor,16.4,4.5,14.0,0,0,1,41.0,Medium
+EMP10470,30,Male,Engineering,Mid,PhD,5.9,3.3,54.0,5,5,2,77.5,High
+EMP10471,25,Female,IT Support,Lead,Diploma,2.6,3.6,19.0,2,0,1,49.7,Medium
+EMP10472,36,Female,Engineering,Lead,PhD,13.9,4.0,36.0,7,3,0,98.0,High
+EMP10473,29,Female,Customer Success,Senior,Bachelor,8.3,3.0,41.0,5,3,1,82.0,High
+EMP10474,35,Female,Marketing,Senior,MBA,15.2,4.0,3.0,3,1,2,30.5,Low
+EMP10475,29,Male,IT Support,Mid,Master,5.5,1.5,105.0,2,1,3,97.9,High
+EMP10476,30,Male,Engineering,Junior,Master,4.1,2.9,22.0,3,1,1,38.1,Medium
+EMP10477,33,Male,Sales,Mid,Bachelor,11.0,2.8,0.0,1,1,0,34.7,Low
+EMP10478,32,Female,IT Support,Junior,Master,10.6,2.5,48.0,3,2,2,73.1,High
+EMP10479,22,Male,Marketing,Senior,Bachelor,0.5,3.2,5.0,7,1,0,60.6,Medium
+EMP10480,24,Female,Sales,Mid,Bachelor,1.3,3.7,24.0,5,4,1,77.8,High
+EMP10481,36,Male,Operations,Manager,MBA,14.2,3.9,30.0,1,0,0,37.2,Medium
+EMP10482,30,Female,Data & Analytics,Senior,Bachelor,11.0,3.6,60.0,6,7,3,98.0,High
+EMP10483,27,Female,Sales,Lead,Bachelor,5.8,2.9,86.0,4,1,2,88.8,High
+EMP10484,22,Male,Sales,Junior,Bachelor,0.0,3.7,6.0,1,2,1,48.5,Medium
+EMP10485,24,Male,Customer Success,Lead,Diploma,1.0,3.5,22.0,4,0,0,38.9,Medium
+EMP10486,22,Male,Engineering,Manager,Master,0.0,4.1,22.0,4,0,1,50.2,Medium
+EMP10487,30,Female,Product,Mid,Bachelor,11.3,3.9,9.0,3,1,1,64.2,Medium
+EMP10488,27,Female,IT Support,Senior,MBA,4.6,3.4,34.0,5,3,1,78.6,High
+EMP10489,25,Male,Customer Success,Senior,MBA,3.0,2.8,8.0,0,0,0,8.0,Low
+EMP10490,30,Female,Data & Analytics,Junior,Bachelor,7.0,2.9,41.0,8,5,1,98.0,High
+EMP10491,33,Male,Sales,Mid,Master,13.2,3.0,21.0,3,0,0,38.2,Medium
+EMP10492,43,Male,Engineering,Mid,MBA,24.9,3.2,31.0,4,3,1,83.2,High
+EMP10493,22,Female,Engineering,Junior,Master,0.9,3.6,85.0,8,2,1,98.0,High
+EMP10494,37,Male,Data & Analytics,Mid,Bachelor,15.2,3.9,26.0,6,3,0,79.1,High
+EMP10495,36,Male,Product,Junior,PhD,14.1,3.4,30.0,3,0,0,55.0,Medium
+EMP10496,26,Male,Sales,Junior,Master,0.0,3.4,44.0,4,2,0,67.5,High
+EMP10497,32,Male,Engineering,Junior,Bachelor,11.5,3.5,24.0,2,1,0,54.1,Medium
+EMP10498,28,Male,IT Support,Manager,Bachelor,6.3,3.0,1.0,3,0,2,36.9,Medium
+EMP10499,32,Male,IT Support,Mid,Bachelor,10.9,2.8,15.0,3,1,1,41.7,Medium
+EMP10500,40,Female,Operations,Manager,Bachelor,16.6,2.2,7.0,2,0,0,23.7,Low
+EMP10501,34,Male,Marketing,Mid,MBA,11.2,2.9,3.0,5,1,1,17.0,Low
+EMP10502,34,Male,Product,Mid,Bachelor,11.2,3.7,34.0,4,0,1,72.3,High
+EMP10503,28,Male,Finance,Mid,Bachelor,8.0,2.9,13.0,2,1,2,27.2,Low
+EMP10504,22,Male,Operations,Mid,Master,0.0,3.2,57.0,6,4,1,93.1,High
+EMP10505,29,Female,Engineering,Junior,Bachelor,11.2,3.7,42.0,4,1,0,59.9,Medium
+EMP10506,38,Female,Customer Success,Senior,Diploma,16.9,3.8,21.0,3,1,2,36.1,Medium
+EMP10507,22,Male,Finance,Junior,Bachelor,0.0,2.6,0.0,2,1,0,25.5,Low
+EMP10508,24,Female,IT Support,Senior,Bachelor,1.7,4.1,10.0,3,0,0,33.1,Low
+EMP10509,31,Male,Operations,Senior,Bachelor,7.7,4.2,4.0,3,3,0,40.9,Medium
+EMP10510,25,Male,Sales,Junior,Bachelor,0.0,2.6,44.0,4,3,0,65.9,High
+EMP10511,26,Male,Data & Analytics,Junior,Bachelor,7.2,2.8,28.0,6,4,3,88.9,High
+EMP10512,28,Male,IT Support,Senior,Master,7.4,4.2,,2,0,0,36.0,Medium
+EMP10513,22,Male,Customer Success,Mid,Diploma,1.1,3.3,13.0,2,3,2,34.9,Low
+EMP10514,25,Female,Engineering,Junior,Bachelor,3.3,1.8,18.0,5,1,3,57.1,Medium
+EMP10515,35,Male,Engineering,Manager,Master,10.2,2.4,24.0,4,0,1,29.6,Low
+EMP10516,23,Female,Data & Analytics,Junior,Master,0.0,3.2,49.0,9,5,0,98.0,High
+EMP10517,22,Male,Finance,Senior,MBA,1.7,2.6,2.0,6,2,0,44.5,Medium
+EMP10518,27,Male,IT Support,Manager,Bachelor,2.9,3.1,1.0,3,0,1,32.4,Low
+EMP10519,35,Female,Engineering,Junior,Bachelor,7.9,3.4,20.0,4,0,0,56.4,Medium
+EMP10520,29,Male,Sales,Junior,Bachelor,6.5,4.4,23.0,0,1,1,51.9,Medium
+EMP10521,28,Male,Data & Analytics,Junior,Master,5.7,3.2,48.0,10,5,1,98.0,High
+EMP10522,31,Female,IT Support,Mid,MBA,9.3,4.2,10.0,2,1,2,46.9,Medium
+EMP10523,22,Female,Customer Success,Junior,Bachelor,1.5,4.4,15.0,1,0,1,41.3,Medium
+EMP10524,33,Female,Finance,Senior,Bachelor,12.3,4.4,8.0,4,0,1,49.9,Medium
+EMP10525,33,Female,Data & Analytics,Junior,PhD,11.5,3.6,90.0,9,4,3,98.0,High
+EMP10526,28,Female,Data & Analytics,Mid,MBA,8.4,2.0,26.0,6,3,0,51.6,Medium
+EMP10527,37,Female,Engineering,Manager,Diploma,12.0,3.7,32.0,7,1,0,81.6,High
+EMP10528,24,Male,Engineering,Senior,MBA,3.0,4.1,52.0,4,1,1,65.8,High
+EMP10529,37,Male,Customer Success,Senior,Bachelor,16.3,3.3,29.0,4,0,0,58.3,Medium
+EMP10530,31,Male,Finance,Mid,Master,6.5,4.6,12.0,1,1,1,42.1,Medium
+EMP10531,28,Male,IT Support,Senior,Master,3.0,4.0,14.0,5,1,0,55.5,Medium
+EMP10532,30,Female,IT Support,Mid,Bachelor,6.5,3.8,23.0,0,1,1,34.2,Low
+EMP10533,30,Female,Sales,Mid,Master,6.7,4.2,10.0,2,1,2,58.1,Medium
+EMP10534,38,Female,HR,Junior,Master,17.5,3.6,38.0,4,1,0,70.4,High
+EMP10535,24,Male,IT Support,Lead,Bachelor,0.8,1.7,23.0,1,1,1,38.3,Medium
+EMP10536,26,Female,Customer Success,Mid,MBA,2.3,3.1,24.0,4,1,0,37.2,Medium
+EMP10537,37,Male,Engineering,Junior,Master,13.8,4.2,22.0,2,0,0,41.2,Medium
+EMP10538,27,Female,Data & Analytics,Mid,Diploma,7.2,2.8,48.0,9,5,1,98.0,High
+EMP10539,36,Male,Engineering,Mid,Bachelor,14.0,3.2,32.0,5,2,2,63.1,Medium
+EMP10540,41,Male,IT Support,Lead,Bachelor,18.6,2.7,32.0,3,1,0,62.4,Medium
+EMP10541,28,Male,Sales,Senior,Master,5.8,4.6,9.0,1,0,0,30.7,Low
+EMP10542,35,Male,Engineering,Senior,Bachelor,15.6,4.6,12.0,4,0,0,61.5,Medium
+EMP10543,24,Female,Operations,Junior,Master,0.5,2.8,16.0,2,3,0,53.7,Medium
+EMP10544,35,Female,Sales,Mid,MBA,15.6,3.5,3.0,0,1,0,19.1,Low
+EMP10545,32,Female,Product,Mid,Bachelor,10.4,2.9,15.0,3,0,1,42.8,Medium
+EMP10546,33,Male,Engineering,Junior,Master,10.7,3.8,65.0,4,2,1,89.8,High
+EMP10547,27,Male,Operations,Mid,Master,10.0,3.8,17.0,0,0,1,40.5,Medium
+EMP10548,22,Female,Marketing,Senior,Bachelor,0.0,4.0,34.0,8,1,1,62.9,Medium
+EMP10549,34,Female,HR,Junior,Diploma,11.3,3.6,0.0,2,2,0,26.4,Low
+EMP10550,22,Male,Marketing,Mid,MBA,0.0,5.0,3.0,5,2,0,53.8,Medium
+EMP10551,29,Male,Customer Success,Junior,Master,8.9,2.7,9.0,2,1,3,58.4,Medium
+EMP10552,36,Female,Sales,Junior,Master,17.4,2.2,15.0,4,0,0,38.5,Medium
+EMP10553,32,Male,Sales,Junior,Master,13.3,3.1,51.0,3,1,2,66.6,High
+EMP10554,42,Male,Customer Success,Manager,Diploma,22.4,2.3,2.0,3,1,0,30.6,Low
+EMP10555,37,Male,Data & Analytics,Senior,Master,14.6,2.4,50.0,6,4,1,98.0,High
+EMP10556,27,Male,Engineering,Manager,Master,4.3,2.7,31.0,3,0,0,37.7,Medium
+EMP10557,31,Female,Engineering,Mid,MBA,5.7,2.8,62.0,5,5,1,98.0,High
+EMP10558,30,Female,HR,Junior,Bachelor,12.1,2.7,2.0,1,0,0,8.6,Low
+EMP10559,22,Male,Sales,Mid,MBA,0.9,3.8,4.0,1,0,0,5.0,Low
+EMP10560,25,Male,Operations,Mid,Bachelor,2.0,3.0,1.0,3,0,2,34.0,Low
+EMP10561,27,Male,Engineering,Lead,Bachelor,7.7,3.3,22.0,2,0,1,45.7,Medium
+EMP10562,22,Male,Engineering,Junior,Bachelor,0.0,4.0,18.0,4,1,0,63.2,Medium
+EMP10563,31,Male,Engineering,Mid,Diploma,9.8,2.9,49.0,4,1,1,83.4,High
+EMP10564,29,Female,Product,Junior,MBA,6.7,3.2,17.0,4,0,2,58.2,Medium
+EMP10565,22,Male,Sales,Mid,Master,1.3,3.7,25.0,3,1,1,53.6,Medium
+EMP10566,33,Male,Data & Analytics,Senior,Master,10.9,2.0,47.0,10,5,0,98.0,High
+EMP10567,35,Male,Data & Analytics,Mid,Master,10.1,1.7,35.0,10,3,2,98.0,High
+EMP10568,32,Male,Customer Success,Mid,Diploma,10.2,3.6,11.0,1,0,0,22.6,Low
+EMP10569,29,Male,Product,Mid,Master,9.1,3.7,145.0,5,2,2,98.0,High
+EMP10570,34,Male,Marketing,Mid,Bachelor,11.9,4.8,,4,4,1,92.4,High
+EMP10571,35,Other,Finance,Senior,Bachelor,14.6,3.5,40.0,4,0,2,66.3,High
+EMP10572,32,Male,Data & Analytics,Lead,MBA,7.9,4.0,56.0,10,5,3,98.0,High
+EMP10573,26,Male,Sales,Manager,Master,3.9,3.3,10.0,5,2,2,71.4,High
+EMP10574,32,Female,Customer Success,Senior,Bachelor,8.8,3.6,5.0,2,0,0,25.7,Low
+EMP10575,38,Other,IT Support,Mid,Bachelor,17.5,4.6,0.0,0,1,2,35.2,Medium
+EMP10576,27,Female,Engineering,Senior,MBA,5.1,1.9,19.0,5,1,0,49.2,Medium
+EMP10577,43,Female,IT Support,Mid,Bachelor,22.4,3.7,2.0,3,0,0,29.5,Low
+EMP10578,27,Male,Marketing,Mid,Master,7.2,4.9,20.0,5,1,1,34.8,Low
+EMP10579,31,Male,Engineering,Lead,Diploma,10.4,3.6,32.0,3,2,1,53.4,Medium
+EMP10580,26,Male,Data & Analytics,Junior,Bachelor,4.5,4.6,62.0,6,4,2,98.0,High
+EMP10581,32,Female,IT Support,Lead,Bachelor,8.0,3.0,25.0,2,1,1,51.2,Medium
+EMP10582,22,Female,Marketing,Mid,Master,0.0,3.4,58.0,3,1,3,62.2,Medium
+EMP10583,27,Male,Product,Senior,MBA,3.9,3.4,1.0,4,0,0,20.5,Low
+EMP10584,24,Male,Sales,Senior,Master,1.3,1.8,8.0,1,1,0,11.5,Low
+EMP10585,31,Female,Engineering,Lead,Diploma,8.3,2.6,31.0,7,1,2,80.7,High
+EMP10586,36,Male,Engineering,Senior,Bachelor,12.0,2.6,18.0,1,1,0,36.9,Medium
+EMP10587,34,Male,Engineering,Senior,Master,8.1,4.0,25.0,1,1,1,35.1,Medium
+EMP10588,22,Female,Engineering,Junior,Master,0.0,4.0,27.0,4,0,1,43.0,Medium
+EMP10589,43,Female,Engineering,Mid,MBA,21.4,3.6,18.0,5,1,1,53.4,Medium
+EMP10590,32,Female,Engineering,Junior,Bachelor,7.3,4.0,25.0,5,1,1,57.9,Medium
+EMP10591,26,Female,Sales,Senior,MBA,4.0,3.3,10.0,3,2,0,40.7,Medium
+EMP10592,31,Male,Engineering,Mid,Master,12.8,4.2,33.0,4,0,2,79.5,High
+EMP10593,32,Female,Product,Senior,Bachelor,12.0,3.4,20.0,2,0,0,20.7,Low
+EMP10594,26,Female,Customer Success,Junior,Bachelor,7.3,3.4,9.0,1,1,0,46.2,Medium
+EMP10595,32,Male,Data & Analytics,Junior,MBA,10.8,3.2,30.0,6,3,0,64.2,Medium
+EMP10596,27,Male,Operations,Senior,Bachelor,7.3,3.9,3.0,3,3,1,61.8,Medium
+EMP10597,28,Male,Engineering,Junior,Bachelor,4.6,3.1,20.0,4,0,1,39.0,Medium
+EMP10598,26,Male,Engineering,Junior,Bachelor,2.7,4.1,36.0,3,0,2,46.4,Medium
+EMP10599,22,Female,Engineering,Junior,PhD,0.0,2.6,52.0,4,3,2,98.0,High
+EMP10600,31,Female,Engineering,Manager,Master,11.4,2.6,40.0,3,0,1,56.0,Medium
+EMP10601,34,Male,Engineering,Senior,MBA,15.1,3.9,17.0,3,0,2,48.3,Medium
+EMP10602,34,Male,Engineering,Mid,Bachelor,10.9,3.3,28.0,5,1,1,61.2,Medium
+EMP10603,35,Female,Engineering,Mid,Master,12.5,3.1,35.0,5,2,1,69.2,High
+EMP10604,32,Male,Engineering,Mid,Master,8.5,4.0,32.0,6,1,1,70.8,High
+EMP10605,27,Male,Data & Analytics,Senior,MBA,5.8,3.0,39.0,9,4,0,66.2,High
+EMP10606,36,Female,Engineering,Senior,PhD,16.2,3.3,39.0,5,2,1,58.4,Medium
+EMP10607,22,Male,Data & Analytics,Junior,Bachelor,0.0,4.4,40.0,8,5,0,98.0,High
+EMP10608,25,Male,Marketing,Junior,Master,3.8,4.5,31.0,5,3,1,94.2,High
+EMP10609,25,Male,Operations,Junior,Bachelor,2.4,4.5,2.0,3,2,1,58.9,Medium
+EMP10610,37,Male,Engineering,Senior,Master,15.2,3.2,45.0,4,1,2,66.1,High
+EMP10611,36,Female,Finance,Senior,Bachelor,14.9,4.3,3.0,2,0,2,36.0,Medium
+EMP10612,33,Male,Sales,Mid,Bachelor,10.6,2.7,1.0,1,1,1,5.0,Low
+EMP10613,37,Male,Engineering,Junior,Bachelor,14.8,2.8,79.0,3,2,2,97.9,High
+EMP10614,25,Female,Customer Success,Junior,Master,2.6,1.8,,4,1,1,89.5,High
+EMP10615,33,Female,IT Support,Manager,Bachelor,12.9,4.6,1.0,1,0,1,22.0,Low
+EMP10616,30,Male,Engineering,Mid,Master,8.8,2.8,31.0,10,2,2,97.6,High
+EMP10617,36,Male,Engineering,Senior,Bachelor,14.4,3.3,16.0,2,1,2,47.1,Medium
+EMP10618,30,Female,Finance,Senior,Bachelor,5.5,2.8,12.0,2,0,2,49.2,Medium
+EMP10619,28,Male,HR,Mid,MBA,5.2,3.9,32.0,4,1,0,53.7,Medium
+EMP10620,34,Male,Engineering,Junior,Bachelor,13.8,3.1,66.0,8,2,3,98.0,High
+EMP10621,36,Female,Engineering,Junior,Bachelor,14.1,2.5,30.0,3,1,2,78.6,High
+EMP10622,26,Female,Data & Analytics,Senior,Master,5.3,3.7,41.0,7,6,0,98.0,High
+EMP10623,30,Female,Marketing,Senior,Bachelor,11.5,2.4,17.0,0,1,1,10.6,Low
+EMP10624,24,Female,Sales,Senior,Bachelor,4.1,2.8,7.0,1,3,1,56.3,Medium
+EMP10625,22,Female,Data & Analytics,Mid,Bachelor,0.2,1.9,68.0,5,4,2,98.0,High
+EMP10626,32,Male,Data & Analytics,Junior,Diploma,9.0,2.4,62.0,9,4,4,98.0,High
+EMP10627,34,Female,HR,Manager,Master,6.9,3.5,23.0,1,1,1,38.5,Medium
+EMP10628,32,Male,Engineering,Senior,Master,9.7,2.0,27.0,5,2,1,67.2,High
+EMP10629,22,Male,Engineering,Mid,Master,0.0,2.4,26.0,4,0,1,62.4,Medium
+EMP10630,28,Female,Operations,Manager,Bachelor,6.8,3.4,1.0,2,0,1,22.6,Low
+EMP10631,22,Male,Customer Success,Senior,Bachelor,0.0,3.0,30.0,2,0,2,47.0,Medium
+EMP10632,39,Male,Marketing,Mid,MBA,16.4,4.8,11.0,3,0,1,43.1,Medium
+EMP10633,24,Female,Marketing,Senior,Bachelor,0.0,4.7,7.0,3,0,0,21.7,Low
+EMP10634,38,Male,Engineering,Senior,Bachelor,14.1,2.8,23.0,3,1,0,61.6,Medium
+EMP10635,36,Male,Data & Analytics,Senior,Bachelor,15.0,3.8,56.0,8,4,1,98.0,High
+EMP10636,25,Male,Marketing,Junior,Bachelor,6.4,3.9,2.0,3,1,1,30.2,Low
+EMP10637,24,Female,Engineering,Mid,Diploma,1.8,3.0,47.0,8,3,2,98.0,High
+EMP10638,33,Female,Engineering,Manager,Bachelor,11.7,2.4,53.0,3,3,1,67.7,High
+EMP10639,25,Male,Data & Analytics,Junior,Master,4.9,3.4,86.0,6,5,1,98.0,High
+EMP10640,31,Female,Engineering,Mid,Bachelor,7.4,3.3,21.0,4,1,0,48.4,Medium
+EMP10641,28,Male,Product,Mid,Diploma,6.7,3.1,4.0,3,0,1,39.1,Medium
+EMP10642,22,Female,Engineering,Mid,Bachelor,0.0,3.7,20.0,2,2,2,41.2,Medium
+EMP10643,22,Male,Product,Senior,Bachelor,1.7,2.9,7.0,0,0,1,22.8,Low
+EMP10644,32,Male,Engineering,Manager,Master,10.3,2.6,23.0,2,0,1,47.3,Medium
+EMP10645,27,Female,Customer Success,Junior,Master,5.6,3.5,25.0,3,0,1,55.7,Medium
+EMP10646,27,Male,Sales,Junior,Bachelor,3.4,3.7,12.0,1,0,0,42.8,Medium
+EMP10647,35,Male,Operations,Junior,Bachelor,14.4,2.6,36.0,6,1,1,68.2,High
+EMP10648,38,Female,Finance,Lead,Bachelor,20.2,4.0,1.0,1,0,1,21.2,Low
+EMP10649,29,Female,Marketing,Senior,Bachelor,5.0,2.2,19.0,1,0,1,17.2,Low
+EMP10650,28,Male,Engineering,Mid,Bachelor,5.3,3.0,,5,2,2,79.5,High
+EMP10651,34,Male,Marketing,Senior,Master,12.5,3.2,34.0,5,1,1,77.0,High
+EMP10652,22,Male,Sales,Lead,Bachelor,1.6,3.0,39.0,5,1,1,75.8,High
+EMP10653,32,Male,HR,Lead,Bachelor,8.9,3.0,24.0,1,3,2,78.5,High
+EMP10654,34,Male,Data & Analytics,Lead,Master,6.3,4.7,80.0,8,5,4,98.0,High
+EMP10655,35,Female,Engineering,Mid,Diploma,15.7,2.8,19.0,3,0,1,42.1,Medium
+EMP10656,22,Other,Product,Senior,Master,1.5,5.0,21.0,3,2,0,38.4,Medium
+EMP10657,26,Male,Data & Analytics,Mid,Bachelor,0.5,3.7,25.0,6,5,1,98.0,High
+EMP10658,25,Male,Sales,Lead,Bachelor,1.8,3.5,0.0,3,0,1,23.7,Low
+EMP10659,31,Male,Sales,Senior,Diploma,12.1,3.7,5.0,3,0,0,38.6,Medium
+EMP10660,33,Male,Product,Senior,Bachelor,13.9,5.0,2.0,5,2,0,47.3,Medium
+EMP10661,39,Female,IT Support,Senior,Bachelor,18.9,2.7,5.0,5,2,0,65.9,High
+EMP10662,28,Male,Sales,Junior,Master,5.6,2.6,12.0,4,0,1,43.1,Medium
+EMP10663,28,Male,Engineering,Mid,Master,6.2,2.9,21.0,2,0,1,47.5,Medium
+EMP10664,37,Female,Engineering,Manager,Master,14.7,3.4,63.0,7,2,1,98.0,High
+EMP10665,32,Male,Engineering,Manager,Bachelor,12.3,2.2,12.0,3,1,0,25.5,Low
+EMP10666,38,Female,Engineering,Junior,Bachelor,14.2,3.4,36.0,4,0,1,55.3,Medium
+EMP10667,32,Male,Engineering,Junior,Diploma,8.4,4.6,15.0,3,0,0,20.1,Low
+EMP10668,24,Female,Engineering,Junior,Bachelor,4.0,3.5,56.0,5,2,1,91.1,High
+EMP10669,23,Female,Product,Senior,Master,0.9,3.2,48.0,9,2,1,84.1,High
+EMP10670,22,Female,Engineering,Senior,Master,2.8,3.0,39.0,7,1,1,82.4,High
+EMP10671,34,Female,Customer Success,Junior,Master,10.7,4.0,28.0,2,1,0,5.0,Low
+EMP10672,38,Male,Engineering,Mid,Bachelor,15.9,2.8,,4,0,1,52.0,Medium
+EMP10673,42,Male,Marketing,Lead,Bachelor,18.2,4.7,75.0,5,3,1,98.0,High
+EMP10674,36,Female,Data & Analytics,Senior,Master,14.0,4.8,71.0,10,4,2,98.0,High
+EMP10675,37,Female,IT Support,Mid,MBA,12.0,3.6,41.0,6,3,0,98.0,High
+EMP10676,27,Male,Engineering,Mid,Diploma,4.0,3.4,31.0,4,1,0,58.3,Medium
+EMP10677,24,Male,Data & Analytics,Mid,Bachelor,0.0,4.1,33.0,7,5,1,98.0,High
+EMP10678,36,Male,IT Support,Mid,Bachelor,15.4,4.2,40.0,4,0,1,52.5,Medium
+EMP10679,33,Male,Customer Success,Mid,Diploma,12.4,2.8,6.0,3,0,0,38.5,Medium
+EMP10680,31,Male,Finance,Senior,Master,5.5,3.0,23.0,3,0,0,35.3,Medium
+EMP10681,33,Female,Engineering,Lead,PhD,13.7,2.5,29.0,7,3,1,89.3,High
+EMP10682,32,Male,Engineering,Senior,Bachelor,15.0,3.7,58.0,3,2,2,98.0,High
+EMP10683,38,Male,Operations,Senior,Master,16.1,3.9,11.0,2,1,0,21.6,Low
+EMP10684,38,Male,IT Support,Junior,Master,14.7,2.5,13.0,2,1,1,49.6,Medium
+EMP10685,34,Female,Sales,Mid,Master,17.6,3.1,23.0,2,1,0,47.5,Medium
+EMP10686,36,Female,Sales,Junior,Bachelor,11.4,2.5,26.0,5,2,1,65.8,High
+EMP10687,34,Male,Engineering,Junior,Bachelor,12.0,2.8,29.0,1,0,0,19.8,Low
+EMP10688,28,Male,HR,Senior,Master,6.4,3.8,13.0,2,2,0,37.5,Medium
+EMP10689,35,Female,Engineering,Manager,Bachelor,15.7,2.9,12.0,2,2,0,30.9,Low
+EMP10690,22,Male,Product,Junior,Master,0.7,3.2,33.0,6,2,1,90.3,High
+EMP10691,37,Male,Data & Analytics,Mid,Diploma,14.0,2.3,101.0,6,5,1,98.0,High
+EMP10692,23,Male,Marketing,Senior,Bachelor,0.0,3.5,30.0,2,0,1,32.9,Low
+EMP10693,32,Female,Engineering,Junior,MBA,9.3,3.4,23.0,2,3,0,36.7,Medium
+EMP10694,25,Male,Engineering,Mid,Bachelor,1.0,2.9,54.0,7,3,1,96.4,High
+EMP10695,34,Male,Sales,Senior,Master,12.1,3.3,17.0,1,1,1,52.0,Medium
+EMP10696,30,Male,Product,Senior,Diploma,6.9,3.5,13.0,2,1,0,34.4,Low
+EMP10697,22,Male,Sales,Junior,Bachelor,0.0,2.8,12.0,4,1,1,41.5,Medium
+EMP10698,33,Male,Engineering,Mid,Bachelor,13.5,2.4,23.0,4,3,0,83.8,High
+EMP10699,27,Female,Marketing,Senior,Bachelor,4.0,4.7,27.0,6,2,1,71.0,High
+EMP10700,36,Male,Marketing,Mid,Bachelor,11.5,3.0,13.0,4,2,1,45.6,Medium
+EMP10701,31,Female,Engineering,Junior,Master,8.7,3.3,27.0,1,0,2,46.2,Medium
+EMP10702,33,Female,Product,Senior,PhD,11.1,4.1,20.0,1,1,0,40.6,Medium
+EMP10703,25,Female,Engineering,Junior,Bachelor,0.0,5.0,,2,1,0,26.7,Low
+EMP10704,27,Female,Engineering,Senior,Bachelor,5.7,2.5,28.0,3,1,1,41.6,Medium
+EMP10705,28,Male,IT Support,Junior,Bachelor,3.9,3.7,5.0,0,1,2,44.2,Medium
+EMP10706,36,Male,Product,Manager,Master,17.4,2.9,11.0,5,1,3,58.8,Medium
+EMP10707,41,Female,Finance,Mid,Bachelor,20.0,3.0,19.0,5,1,1,43.2,Medium
+EMP10708,26,Female,Engineering,Mid,Master,3.2,2.9,41.0,9,2,1,98.0,High
+EMP10709,37,Female,Operations,Junior,Master,13.5,2.6,33.0,2,1,1,63.2,Medium
+EMP10710,22,Male,HR,Mid,Master,0.0,3.4,21.0,2,2,1,45.5,Medium
+EMP10711,23,Female,Sales,Lead,Bachelor,2.2,2.4,40.0,5,4,1,94.6,High
+EMP10712,25,Male,Data & Analytics,Manager,Master,2.9,4.1,83.0,7,4,3,98.0,High
+EMP10713,22,Female,Data & Analytics,Mid,Bachelor,0.0,3.4,55.0,10,4,2,98.0,High
+EMP10714,22,Female,Product,Mid,Bachelor,0.1,3.7,18.0,3,1,1,33.2,Low
+EMP10715,33,Male,IT Support,Senior,PhD,9.8,3.1,22.0,5,3,1,76.5,High
+EMP10716,29,Female,Finance,Lead,Master,6.3,3.1,81.0,4,2,2,98.0,High
+EMP10717,33,Male,IT Support,Mid,Bachelor,6.8,3.6,6.0,1,0,1,22.9,Low
+EMP10718,35,Male,Engineering,Mid,Bachelor,14.9,2.6,16.0,5,2,1,47.9,Medium
+EMP10719,32,Male,HR,Mid,Bachelor,10.6,3.1,11.0,1,1,0,12.8,Low
+EMP10720,34,Female,IT Support,Senior,Bachelor,10.5,2.8,1.0,3,0,0,41.9,Medium
+EMP10721,30,Female,Engineering,Junior,Bachelor,11.8,2.8,81.0,3,3,2,98.0,High
+EMP10722,23,Female,Engineering,Senior,Bachelor,1.2,1.9,28.0,3,0,1,51.0,Medium
+EMP10723,37,Male,HR,Mid,Master,12.9,4.3,23.0,1,1,0,40.1,Medium
+EMP10724,27,Female,Sales,Senior,Master,6.7,2.9,27.0,6,2,1,61.2,Medium
+EMP10725,25,Female,Customer Success,Junior,Master,3.8,4.2,20.0,2,2,0,38.6,Medium
+EMP10726,29,Male,Engineering,Mid,Master,7.8,4.1,,4,1,0,70.6,High
+EMP10727,25,Other,Finance,Mid,Bachelor,2.1,2.5,17.0,3,1,2,89.1,High
+EMP10728,28,Male,Engineering,Senior,Diploma,6.9,2.6,35.0,3,2,2,64.5,Medium
+EMP10729,33,Female,Engineering,Junior,MBA,10.5,5.0,,1,1,0,33.9,Low
+EMP10730,33,Male,Engineering,Mid,MBA,12.1,4.6,37.0,4,1,1,49.1,Medium
+EMP10731,25,Male,Finance,Mid,MBA,0.0,3.4,5.0,0,0,0,5.0,Low
+EMP10732,28,Male,Operations,Mid,Diploma,5.1,3.6,5.0,2,0,3,25.1,Low
+EMP10733,37,Female,Marketing,Senior,Master,18.4,3.0,11.0,2,0,0,22.5,Low
+EMP10734,33,Male,Product,Senior,Bachelor,9.5,3.7,8.0,5,1,0,45.5,Medium
+EMP10735,43,Male,Customer Success,Senior,Master,19.8,2.9,42.0,3,1,1,74.7,High
+EMP10736,38,Female,Data & Analytics,Mid,Master,15.1,2.0,65.0,8,4,2,98.0,High
+EMP10737,37,Female,Finance,Lead,Master,12.6,2.5,17.0,1,1,0,39.2,Medium
+EMP10738,22,Male,Data & Analytics,Mid,Master,0.0,3.4,49.0,10,4,1,98.0,High
+EMP10739,35,Male,Data & Analytics,Junior,Bachelor,12.5,2.6,48.0,5,4,0,91.8,High
+EMP10740,30,Male,Data & Analytics,Junior,Bachelor,8.3,3.4,30.0,5,3,2,79.2,High
+EMP10741,27,Male,Product,Mid,Diploma,4.9,2.6,3.0,1,0,0,5.0,Low
+EMP10742,32,Female,HR,Senior,Master,9.7,2.9,72.0,4,4,3,95.4,High
+EMP10743,36,Female,Marketing,Senior,Master,14.1,4.0,25.0,2,0,1,35.2,Medium
+EMP10744,34,Female,Engineering,Senior,Bachelor,14.0,3.6,84.0,4,1,2,75.6,High
+EMP10745,25,Male,Customer Success,Mid,Bachelor,2.6,3.4,7.0,1,0,2,12.0,Low
+EMP10746,35,Female,Data & Analytics,Mid,PhD,11.9,4.0,62.0,9,5,4,98.0,High
+EMP10747,27,Male,Marketing,Junior,Master,4.4,3.7,13.0,4,1,1,49.8,Medium
+EMP10748,32,Female,Customer Success,Mid,MBA,11.2,4.4,5.0,2,0,0,24.3,Low
+EMP10749,29,Female,Sales,Mid,Master,9.8,3.1,21.0,0,3,1,61.3,Medium
+EMP10750,29,Female,Engineering,Junior,Master,5.7,3.1,27.0,2,3,1,51.3,Medium
+EMP10751,35,Female,IT Support,Junior,Bachelor,13.2,2.5,3.0,6,2,1,66.0,High
+EMP10752,24,Male,Sales,Mid,Master,2.7,3.1,13.0,1,0,1,14.5,Low
+EMP10753,42,Female,Product,Senior,Bachelor,18.0,4.1,1.0,5,3,0,61.2,Medium
+EMP10754,22,Male,Engineering,Manager,Bachelor,0.0,4.3,34.0,4,0,1,57.2,Medium
+EMP10755,27,Female,Finance,Manager,Master,2.1,4.1,20.0,5,2,1,66.7,High
+EMP10756,33,Male,Sales,Senior,Diploma,7.5,2.1,2.0,3,1,0,23.1,Low
+EMP10757,34,Female,Marketing,Mid,Bachelor,12.7,4.2,3.0,1,1,1,33.2,Low
+EMP10758,30,Male,Customer Success,Senior,MBA,7.2,2.1,2.0,1,1,1,27.4,Low
+EMP10759,30,Male,Finance,Senior,Bachelor,8.4,4.0,17.0,3,1,1,30.2,Low
+EMP10760,33,Male,Engineering,Junior,Bachelor,11.0,3.1,14.0,6,1,0,64.5,Medium
+EMP10761,29,Female,Product,Mid,Bachelor,5.0,3.9,25.0,2,0,1,25.1,Low
+EMP10762,39,Female,Engineering,Lead,Bachelor,16.9,2.5,12.0,2,0,0,16.5,Low
+EMP10763,36,Male,HR,Mid,Master,11.5,4.2,13.0,0,0,1,27.2,Low
+EMP10764,36,Male,Engineering,Mid,Bachelor,16.8,2.4,,5,2,2,98.0,High
+EMP10765,25,Female,Sales,Mid,Master,0.3,2.9,31.0,8,5,1,98.0,High
+EMP10766,30,Male,HR,Junior,Diploma,7.6,2.7,1.0,1,0,0,15.5,Low
+EMP10767,29,Male,Customer Success,Mid,Bachelor,4.9,2.2,31.0,6,1,1,53.8,Medium
+EMP10768,24,Male,Product,Mid,MBA,3.1,3.5,12.0,4,2,2,51.5,Medium
+EMP10769,33,Male,Finance,Junior,Bachelor,10.3,4.7,34.0,3,0,0,25.0,Low
+EMP10770,27,Male,Engineering,Junior,Master,4.0,5.0,37.0,4,1,2,60.9,Medium
+EMP10771,34,Male,Customer Success,Lead,Bachelor,13.7,3.5,21.0,1,1,1,24.8,Low
+EMP10772,24,Male,Engineering,Mid,Bachelor,2.1,4.2,103.0,5,3,2,98.0,High
+EMP10773,41,Male,Data & Analytics,Mid,Bachelor,20.0,3.6,30.0,7,6,0,98.0,High
+EMP10774,25,Male,Finance,Mid,Bachelor,1.0,3.7,18.0,4,0,0,47.5,Medium
+EMP10775,32,Male,Engineering,Manager,Bachelor,7.2,3.2,23.0,3,1,2,27.6,Low
+EMP10776,35,Male,Engineering,Mid,Master,13.2,3.5,21.0,4,2,0,39.2,Medium
+EMP10777,27,Female,Operations,Mid,PhD,4.4,3.8,15.0,2,1,0,18.6,Low
+EMP10778,36,Male,Operations,Lead,MBA,15.3,3.0,2.0,2,2,1,17.8,Low
+EMP10779,23,Male,Sales,Lead,Master,0.8,3.3,27.0,4,0,0,40.4,Medium
+EMP10780,39,Male,Operations,Junior,Bachelor,17.4,3.4,15.0,1,2,1,47.2,Medium
+EMP10781,31,Male,Marketing,Senior,Bachelor,5.8,4.0,15.0,1,3,1,32.9,Low
+EMP10782,27,Male,Engineering,Mid,Bachelor,8.8,2.7,13.0,2,0,2,32.8,Low
+EMP10783,29,Male,Product,Mid,Bachelor,6.7,3.4,11.0,3,1,1,44.0,Medium
+EMP10784,35,Female,Engineering,Junior,Master,14.4,4.7,67.0,5,2,1,98.0,High
+EMP10785,27,Male,Customer Success,Junior,Master,3.3,4.2,17.0,6,1,0,57.9,Medium
+EMP10786,26,Female,Sales,Senior,Bachelor,4.6,4.3,18.0,2,0,1,39.7,Medium
+EMP10787,29,Male,Data & Analytics,Mid,Bachelor,4.4,3.4,52.0,7,4,1,98.0,High
+EMP10788,23,Male,Data & Analytics,Mid,MBA,1.9,3.6,53.0,8,5,3,98.0,High
+EMP10789,41,Male,IT Support,Senior,MBA,18.3,4.1,13.0,3,1,1,38.5,Medium
+EMP10790,27,Male,Engineering,Senior,Bachelor,5.1,4.5,47.0,4,1,0,52.4,Medium
+EMP10791,35,Male,Sales,Junior,PhD,14.4,2.0,24.0,2,1,2,68.3,High
+EMP10792,32,Female,Marketing,Senior,Diploma,7.5,2.5,40.0,4,1,0,42.5,Medium
+EMP10793,25,Male,Sales,Junior,Bachelor,1.6,4.3,5.0,5,2,0,60.4,Medium
+EMP10794,30,Female,Engineering,Senior,Bachelor,8.9,3.2,18.0,4,4,1,54.1,Medium
+EMP10795,35,Female,Customer Success,Senior,Master,17.2,2.9,9.0,3,1,2,56.7,Medium
+EMP10796,29,Male,IT Support,Manager,Diploma,6.7,2.5,29.0,2,1,1,58.9,Medium
+EMP10797,38,Male,Sales,Junior,PhD,17.2,3.0,25.0,4,2,0,74.4,High
+EMP10798,37,Male,Operations,Junior,Bachelor,14.8,2.4,5.0,0,0,0,5.0,Low
+EMP10799,36,Male,IT Support,Mid,Bachelor,17.9,4.9,5.0,1,0,0,24.2,Low
+EMP10800,28,Male,Operations,Mid,Master,2.5,3.4,50.0,5,3,0,78.4,High
+EMP10801,24,Male,Engineering,Junior,Master,2.2,3.4,52.0,5,4,1,88.0,High
+EMP10802,27,Male,Sales,Lead,Bachelor,1.7,3.8,15.0,2,1,1,38.9,Medium
+EMP10803,32,Male,Sales,Junior,MBA,5.0,4.1,17.0,4,3,2,79.5,High
+EMP10804,34,Other,Data & Analytics,Mid,Master,12.6,4.1,45.0,5,5,0,93.1,High
+EMP10805,22,Female,HR,Senior,MBA,0.3,4.2,9.0,6,3,0,66.8,High
+EMP10806,30,Female,IT Support,Mid,MBA,7.4,3.0,44.0,3,2,1,59.7,Medium
+EMP10807,31,Male,IT Support,Senior,Master,8.8,3.2,10.0,3,2,1,35.1,Medium
+EMP10808,29,Male,Data & Analytics,Junior,Bachelor,13.2,3.9,35.0,7,4,2,98.0,High
+EMP10809,38,Male,Engineering,Mid,Master,15.5,3.0,28.0,2,1,0,42.3,Medium
+EMP10810,33,Male,IT Support,Junior,Bachelor,12.0,3.4,12.0,1,1,0,36.9,Medium
+EMP10811,38,Male,Finance,Junior,Master,14.7,3.7,19.0,1,1,1,25.2,Low
+EMP10812,29,Female,Engineering,Lead,Bachelor,7.6,3.9,25.0,3,0,1,71.7,High
+EMP10813,36,Female,IT Support,Junior,Master,13.5,2.2,11.0,0,1,1,5.0,Low
+EMP10814,40,Male,Customer Success,Mid,Bachelor,17.2,3.9,13.0,0,4,1,55.0,Medium
+EMP10815,38,Male,Marketing,Mid,Bachelor,19.6,3.2,5.0,4,0,0,31.0,Low
+EMP10816,24,Male,Sales,Mid,Bachelor,4.4,3.9,4.0,3,1,1,29.0,Low
+EMP10817,29,Male,Data & Analytics,Lead,Bachelor,7.3,3.9,26.0,5,4,1,81.0,High
+EMP10818,28,Male,Engineering,Junior,Master,1.4,4.5,46.0,3,2,1,81.1,High
+EMP10819,33,Male,Product,Senior,Master,10.3,4.3,18.0,2,1,1,54.2,Medium
+EMP10820,35,Male,Finance,Manager,Master,18.4,4.3,26.0,0,0,1,33.3,Low
+EMP10821,25,Female,Engineering,Mid,Bachelor,2.5,4.4,35.0,9,2,0,94.4,High
+EMP10822,31,Female,Product,Manager,Bachelor,11.2,3.6,20.0,4,1,0,33.6,Low
+EMP10823,22,Female,Data & Analytics,Junior,Bachelor,2.9,3.4,36.0,6,3,0,78.8,High
+EMP10824,39,Male,Marketing,Mid,Bachelor,17.4,4.0,9.0,3,1,0,44.5,Medium
+EMP10825,27,Male,Customer Success,Mid,PhD,3.3,3.9,23.0,5,2,1,38.9,Medium
+EMP10826,31,Male,Product,Senior,Bachelor,4.1,3.2,18.0,5,2,2,67.7,High
+EMP10827,29,Male,Product,Manager,Bachelor,8.4,3.7,12.0,3,0,0,29.6,Low
+EMP10828,37,Male,HR,Mid,Bachelor,13.4,3.4,34.0,5,2,0,86.6,High
+EMP10829,22,Female,Data & Analytics,Senior,Bachelor,0.4,2.8,62.0,6,4,4,98.0,High
+EMP10830,30,Female,Engineering,Junior,Master,5.5,4.3,23.0,3,2,0,58.6,Medium
+EMP10831,30,Male,Data & Analytics,Mid,Master,7.5,3.4,36.0,7,3,0,84.2,High
+EMP10832,28,Male,Engineering,Mid,Bachelor,6.1,4.8,,6,1,0,74.9,High
+EMP10833,41,Female,Engineering,Manager,Bachelor,19.5,2.3,18.0,2,0,1,43.4,Medium
+EMP10834,25,Male,Marketing,Senior,Bachelor,0.8,3.0,0.0,2,0,0,5.0,Low
+EMP10835,35,Male,Data & Analytics,Mid,Bachelor,15.4,3.4,65.0,6,4,2,98.0,High
+EMP10836,33,Male,Customer Success,Junior,Bachelor,9.8,4.2,5.0,1,2,0,45.7,Medium
+EMP10837,38,Female,Data & Analytics,Junior,Diploma,12.7,3.7,73.0,8,4,1,98.0,High
+EMP10838,26,Other,Sales,Junior,Master,3.8,3.6,31.0,3,1,0,50.2,Medium
+EMP10839,26,Male,Sales,Mid,Master,4.1,2.6,34.0,6,3,1,87.2,High
+EMP10840,37,Female,Engineering,Lead,Bachelor,15.3,2.6,16.0,3,0,1,50.5,Medium
+EMP10841,33,Female,Operations,Mid,Bachelor,13.7,3.6,5.0,3,2,0,27.9,Low
+EMP10842,22,Male,Engineering,Mid,Master,0.0,2.4,33.0,5,2,0,69.9,High
+EMP10843,27,Male,IT Support,Junior,Master,4.8,3.0,11.0,3,0,1,9.6,Low
+EMP10844,33,Male,Engineering,Lead,Master,8.8,3.8,27.0,1,2,1,61.1,Medium
+EMP10845,36,Female,Data & Analytics,Senior,Bachelor,15.6,2.7,32.0,7,4,0,88.0,High
+EMP10846,26,Male,Engineering,Junior,Master,4.4,4.5,23.0,4,0,1,48.5,Medium
+EMP10847,22,Female,IT Support,Senior,Bachelor,0.0,4.3,4.0,3,1,0,24.4,Low
+EMP10848,34,Male,Marketing,Mid,PhD,8.2,2.3,43.0,5,3,0,79.9,High
+EMP10849,23,Female,Sales,Junior,Master,3.9,2.7,11.0,2,2,0,38.8,Medium
+EMP10850,22,Male,Engineering,Mid,Master,0.0,1.8,21.0,3,0,1,45.4,Medium
+EMP10851,22,Male,HR,Mid,Bachelor,0.0,2.9,18.0,4,2,0,65.3,High
+EMP10852,35,Female,Engineering,Junior,Master,13.7,3.9,87.0,6,2,2,98.0,High
+EMP10853,31,Female,Customer Success,Manager,Bachelor,6.6,3.1,7.0,2,0,1,6.4,Low
+EMP10854,29,Female,Engineering,Lead,Bachelor,4.0,3.7,14.0,6,1,1,73.9,High
+EMP10855,39,Male,Engineering,Senior,Bachelor,12.8,2.3,27.0,4,0,0,28.1,Low
+EMP10856,34,Female,Engineering,Mid,Master,13.4,4.0,63.0,5,4,1,98.0,High
+EMP10857,40,Male,Data & Analytics,Mid,Bachelor,16.9,3.0,53.0,8,4,3,98.0,High
+EMP10858,22,Male,Sales,Senior,Bachelor,5.9,3.4,18.0,2,0,1,34.5,Low
+EMP10859,30,Male,Engineering,Mid,PhD,6.0,3.3,34.0,4,2,1,53.6,Medium
+EMP10860,22,Male,HR,Junior,Bachelor,0.0,2.5,14.0,1,0,0,5.0,Low
+EMP10861,29,Male,Data & Analytics,Mid,Master,5.9,2.6,35.0,8,4,0,96.1,High
+EMP10862,29,Other,Marketing,Senior,Bachelor,7.5,4.1,20.0,2,0,1,28.1,Low
+EMP10863,34,Male,Data & Analytics,Mid,Bachelor,11.1,3.7,48.0,8,5,0,98.0,High
+EMP10864,31,Female,Data & Analytics,Junior,MBA,10.2,4.1,85.0,9,4,2,98.0,High
+EMP10865,34,Male,Sales,Senior,Bachelor,10.0,3.6,5.0,3,0,1,19.7,Low
+EMP10866,35,Male,Engineering,Junior,Master,10.2,3.5,20.0,2,0,0,52.5,Medium
+EMP10867,43,Male,Engineering,Mid,Master,17.4,2.2,34.0,5,1,0,69.3,High
+EMP10868,29,Female,Customer Success,Junior,Master,2.6,3.2,30.0,2,2,0,82.2,High
+EMP10869,25,Female,IT Support,Mid,Master,2.0,3.4,36.0,3,0,0,22.6,Low
+EMP10870,32,Female,Data & Analytics,Senior,Bachelor,9.4,4.8,29.0,7,3,1,93.5,High
+EMP10871,26,Other,Engineering,Mid,Bachelor,2.7,3.9,17.0,3,1,0,46.1,Medium
+EMP10872,39,Male,Sales,Junior,Master,19.5,4.5,21.0,2,1,0,45.2,Medium
+EMP10873,29,Male,Data & Analytics,Lead,Master,9.5,3.8,,7,7,2,98.0,High
+EMP10874,27,Female,Engineering,Lead,MBA,4.3,2.9,47.0,4,2,1,91.4,High
+EMP10875,28,Male,Engineering,Lead,MBA,2.4,3.5,24.0,3,0,0,43.2,Medium
+EMP10876,35,Male,Operations,Junior,MBA,11.9,3.6,29.0,3,0,1,29.2,Low
+EMP10877,30,Male,Operations,Mid,Master,6.8,2.7,24.0,2,2,2,45.4,Medium
+EMP10878,27,Female,Engineering,Manager,Bachelor,3.7,3.1,,4,2,0,52.1,Medium
+EMP10879,40,Male,Engineering,Senior,MBA,16.6,3.3,19.0,1,2,1,45.3,Medium
+EMP10880,25,Male,Engineering,Junior,Master,1.7,4.5,52.0,6,2,2,98.0,High
+EMP10881,31,Male,Operations,Junior,Bachelor,8.2,1.9,6.0,3,1,0,25.8,Low
+EMP10882,34,Male,Engineering,Mid,MBA,10.7,4.2,,4,0,1,50.1,Medium
+EMP10883,22,Male,Engineering,Lead,PhD,0.4,2.7,31.0,5,3,2,68.5,High
+EMP10884,33,Male,Finance,Mid,Master,11.7,2.4,20.0,5,1,2,71.5,High
+EMP10885,24,Female,Engineering,Mid,Bachelor,0.2,4.2,19.0,5,2,0,72.9,High
+EMP10886,35,Male,Operations,Junior,Bachelor,15.5,3.9,6.0,4,0,0,34.8,Low
+EMP10887,25,Male,Engineering,Senior,MBA,1.0,4.3,73.0,4,2,3,98.0,High
+EMP10888,35,Female,Engineering,Lead,PhD,9.8,4.0,30.0,5,1,1,60.4,Medium
+EMP10889,37,Male,Engineering,Mid,Bachelor,15.8,4.8,40.0,4,1,0,50.8,Medium
+EMP10890,36,Male,Operations,Senior,Bachelor,12.4,3.8,75.0,5,5,2,98.0,High
+EMP10891,32,Female,Customer Success,Manager,PhD,10.6,3.3,15.0,3,1,0,39.1,Medium
+EMP10892,29,Male,Finance,Junior,Bachelor,2.2,3.6,22.0,3,1,0,36.0,Medium
+EMP10893,27,Female,Data & Analytics,Mid,Master,7.8,4.3,38.0,6,3,2,96.7,High
+EMP10894,39,Female,Operations,Mid,Diploma,18.3,2.9,1.0,4,1,0,18.3,Low
+EMP10895,26,Female,Engineering,Senior,Bachelor,1.0,2.9,21.0,7,1,0,39.5,Medium
+EMP10896,24,Male,Product,Mid,Master,0.0,3.2,57.0,6,2,1,93.7,High
+EMP10897,34,Male,Customer Success,Senior,Bachelor,15.3,1.9,0.0,0,1,1,23.8,Low
+EMP10898,26,Male,Engineering,Senior,Bachelor,2.5,3.5,28.0,3,0,0,57.2,Medium
+EMP10899,25,Male,Engineering,Mid,MBA,1.3,2.1,25.0,2,0,1,45.8,Medium
+EMP10900,22,Female,Engineering,Lead,Bachelor,0.0,3.4,49.0,4,2,1,85.1,High
+EMP10901,28,Male,Engineering,Mid,Diploma,5.3,4.0,14.0,4,0,2,62.8,Medium
+EMP10902,30,Male,Engineering,Junior,Master,7.5,3.1,41.0,5,2,0,79.6,High
+EMP10903,32,Male,Sales,Senior,Bachelor,11.4,4.6,21.0,4,0,1,46.6,Medium
+EMP10904,36,Male,Data & Analytics,Senior,Bachelor,11.2,2.4,45.0,7,4,0,98.0,High
+EMP10905,34,Male,Customer Success,Mid,Bachelor,9.0,4.2,51.0,3,1,2,87.3,High
+EMP10906,29,Female,Finance,Lead,Bachelor,7.9,3.9,31.0,5,2,1,73.4,High
+EMP10907,29,Male,Product,Lead,Bachelor,9.0,2.2,,2,1,0,8.4,Low
+EMP10908,34,Female,Engineering,Mid,Bachelor,8.9,5.0,23.0,6,2,1,54.0,Medium
+EMP10909,38,Female,Data & Analytics,Manager,Master,18.2,3.4,42.0,6,6,0,98.0,High
+EMP10910,31,Male,Sales,Junior,Master,9.1,2.8,15.0,4,0,0,42.9,Medium
+EMP10911,28,Male,Engineering,Junior,Master,8.2,2.4,31.0,7,2,0,83.0,High
+EMP10912,25,Male,Sales,Junior,Master,2.9,3.2,17.0,0,0,1,32.8,Low
+EMP10913,22,Female,Data & Analytics,Lead,Bachelor,0.0,3.3,35.0,7,3,0,73.3,High
+EMP10914,34,Male,Sales,Senior,Bachelor,11.7,3.5,70.0,6,2,1,83.7,High
+EMP10915,34,Male,Data & Analytics,Junior,Master,14.1,3.2,35.0,5,4,0,91.5,High
+EMP10916,34,Male,Product,Mid,Master,10.2,3.8,54.0,3,1,2,92.8,High
+EMP10917,30,Female,IT Support,Senior,Bachelor,7.2,3.1,12.0,1,1,1,35.9,Medium
+EMP10918,39,Male,HR,Junior,MBA,16.6,2.0,18.0,3,1,0,24.0,Low
+EMP10919,28,Male,Engineering,Lead,MBA,0.2,3.3,44.0,4,3,0,78.4,High
+EMP10920,36,Female,Customer Success,Senior,Master,17.3,1.7,16.0,1,0,1,14.9,Low
+EMP10921,30,Male,Marketing,Mid,Bachelor,6.2,3.6,10.0,3,1,1,22.4,Low
+EMP10922,27,Female,Customer Success,Manager,MBA,6.0,2.7,9.0,3,1,1,38.3,Medium
+EMP10923,34,Female,Finance,Mid,Master,11.8,3.5,16.0,7,1,2,73.7,High
+EMP10924,33,Female,Data & Analytics,Manager,MBA,13.5,4.3,72.0,7,5,1,98.0,High
+EMP10925,33,Male,Engineering,Senior,MBA,11.8,2.7,44.0,5,2,2,91.7,High
+EMP10926,31,Female,Engineering,Senior,MBA,8.5,4.1,14.0,3,2,0,37.7,Medium
+EMP10927,30,Female,Marketing,Junior,Master,6.2,3.1,10.0,3,1,3,51.0,Medium
+EMP10928,45,Male,Sales,Lead,Bachelor,24.6,4.6,10.0,9,3,0,81.6,High
+EMP10929,38,Male,Engineering,Mid,Master,12.3,3.1,22.0,4,0,1,45.7,Medium
+EMP10930,35,Male,Engineering,Junior,Master,14.3,2.8,37.0,5,2,0,75.8,High
+EMP10931,31,Male,Finance,Junior,Master,6.8,3.9,11.0,2,0,0,38.5,Medium
+EMP10932,37,Male,IT Support,Mid,Bachelor,17.5,3.1,13.0,1,1,1,39.3,Medium
+EMP10933,34,Male,Marketing,Mid,Bachelor,12.3,2.8,0.0,2,1,1,36.9,Medium
+EMP10934,31,Male,Engineering,Senior,PhD,10.3,3.1,34.0,5,2,3,84.9,High
+EMP10935,29,Female,Engineering,Lead,Master,7.2,3.4,40.0,4,1,1,72.7,High
+EMP10936,30,Male,Engineering,Junior,PhD,4.5,4.3,39.0,6,3,1,98.0,High
+EMP10937,22,Female,Customer Success,Senior,MBA,0.0,2.0,69.0,3,1,1,98.0,High
+EMP10938,32,Male,Engineering,Junior,Master,11.3,3.4,57.0,3,3,4,98.0,High
+EMP10939,28,Male,Sales,Lead,Master,6.3,3.8,16.0,2,1,1,39.9,Medium
+EMP10940,40,Male,Engineering,Senior,PhD,20.4,3.5,28.0,7,1,1,91.8,High
+EMP10941,31,Male,Sales,Mid,Master,9.8,4.3,,4,1,0,72.5,High
+EMP10942,23,Male,Operations,Senior,Master,0.0,3.3,52.0,3,1,2,65.4,High
+EMP10943,30,Male,Finance,Mid,Bachelor,6.4,3.3,31.0,3,1,2,66.9,High
+EMP10944,24,Male,Engineering,Mid,Master,2.2,3.8,22.0,4,4,0,54.9,Medium
+EMP10945,33,Female,Engineering,Lead,Master,6.4,3.5,131.0,4,2,1,98.0,High
+EMP10946,32,Male,Engineering,Mid,Bachelor,13.3,3.1,17.0,3,0,0,56.6,Medium
+EMP10947,36,Female,Customer Success,Mid,Bachelor,14.9,3.8,23.0,1,1,1,53.2,Medium
+EMP10948,26,Female,Customer Success,Mid,Bachelor,6.5,2.9,43.0,5,5,0,98.0,High
+EMP10949,31,Female,Sales,Lead,Bachelor,5.8,3.0,5.0,2,1,0,21.6,Low
+EMP10950,22,Female,Sales,Mid,Bachelor,2.5,3.0,43.0,6,3,0,90.7,High
+EMP10951,35,Male,Operations,Junior,Bachelor,17.5,4.3,7.0,3,1,1,52.4,Medium
+EMP10952,34,Male,Engineering,Senior,PhD,9.4,1.1,94.0,5,2,1,98.0,High
+EMP10953,33,Female,Customer Success,Lead,Master,12.5,3.7,14.0,4,1,0,54.2,Medium
+EMP10954,31,Male,Data & Analytics,Junior,Bachelor,9.0,3.4,80.0,7,5,3,98.0,High
+EMP10955,33,Male,Data & Analytics,Junior,Bachelor,7.9,2.2,26.0,6,3,2,91.6,High
+EMP10956,40,Female,Marketing,Junior,Master,19.0,3.6,30.0,4,1,0,46.8,Medium
+EMP10957,29,Female,Engineering,Mid,Bachelor,8.7,3.7,26.0,5,1,1,78.5,High
+EMP10958,31,Female,Engineering,Mid,MBA,7.8,3.8,24.0,3,1,1,57.1,Medium
+EMP10959,24,Other,HR,Senior,Master,4.3,1.5,13.0,4,0,0,30.1,Low
+EMP10960,25,Female,Engineering,Senior,MBA,0.0,4.4,,4,0,0,49.5,Medium
+EMP10961,31,Male,Sales,Senior,Bachelor,6.0,2.9,4.0,3,0,1,28.1,Low
+EMP10962,37,Female,Engineering,Mid,Master,15.3,3.9,34.0,10,2,0,88.1,High
+EMP10963,29,Male,Data & Analytics,Lead,Bachelor,7.1,3.9,30.0,4,3,0,83.4,High
+EMP10964,29,Male,Product,Mid,Diploma,5.6,2.8,56.0,3,1,2,87.9,High
+EMP10965,28,Female,Product,Manager,Master,7.6,3.9,9.0,2,0,1,42.0,Medium
+EMP10966,27,Male,Operations,Senior,Bachelor,6.1,3.1,4.0,0,2,1,45.5,Medium
+EMP10967,32,Male,Product,Junior,Bachelor,11.7,2.0,5.0,4,1,0,38.3,Medium
+EMP10968,22,Male,Sales,Senior,Bachelor,0.0,4.2,10.0,3,0,1,13.5,Low
+EMP10969,38,Female,Data & Analytics,Mid,Master,17.2,2.9,38.0,8,3,0,98.0,High
+EMP10970,27,Male,Operations,Senior,Bachelor,4.1,2.8,12.0,1,0,1,30.5,Low
+EMP10971,35,Female,IT Support,Junior,Master,17.1,3.1,45.0,3,1,1,86.7,High
+EMP10972,23,Male,HR,Junior,Bachelor,0.0,3.6,22.0,1,0,1,43.6,Medium
+EMP10973,35,Female,Engineering,Lead,Master,17.2,3.4,36.0,11,1,0,98.0,High
+EMP10974,35,Female,Engineering,Junior,MBA,13.1,3.8,14.0,1,0,1,28.0,Low
+EMP10975,33,Male,Engineering,Lead,MBA,8.2,2.5,33.0,6,1,2,87.5,High
+EMP10976,25,Male,Sales,Mid,MBA,5.7,2.9,3.0,2,0,1,5.0,Low
+EMP10977,32,Male,Engineering,Senior,Bachelor,10.3,3.3,40.0,9,2,0,97.3,High
+EMP10978,23,Female,Marketing,Senior,Bachelor,2.7,4.7,5.0,4,1,1,54.8,Medium
+EMP10979,29,Female,Sales,Mid,Master,9.4,3.3,18.0,2,0,0,28.9,Low
+EMP10980,37,Female,Product,Mid,Bachelor,15.7,4.2,8.0,1,0,2,27.6,Low
+EMP10981,35,Male,HR,Junior,Bachelor,11.8,3.4,35.0,4,0,1,61.8,Medium
+EMP10982,31,Female,Engineering,Junior,Bachelor,11.0,3.1,14.0,3,1,0,55.5,Medium
+EMP10983,25,Female,Engineering,Mid,Bachelor,3.0,3.2,,2,0,0,39.7,Medium
+EMP10984,34,Female,Operations,Senior,Bachelor,13.4,3.3,3.0,1,0,0,8.0,Low
+EMP10985,31,Female,Marketing,Manager,PhD,4.7,3.8,37.0,4,1,2,84.3,High
+EMP10986,22,Male,Operations,Lead,Bachelor,0.9,4.4,42.0,6,3,0,98.0,High
+EMP10987,35,Male,Data & Analytics,Senior,Master,11.7,3.7,43.0,6,6,1,98.0,High
+EMP10988,30,Female,Engineering,Senior,Bachelor,11.3,4.2,24.0,2,2,2,93.9,High
+EMP10989,38,Female,Finance,Senior,Master,17.2,2.7,55.0,6,2,1,96.0,High
+EMP10990,24,Male,Finance,Mid,Bachelor,2.5,3.1,13.0,5,3,1,75.5,High
+EMP10991,22,Male,Operations,Lead,PhD,1.0,2.9,27.0,1,1,1,48.4,Medium
+EMP10992,32,Male,Engineering,Senior,PhD,8.0,3.6,43.0,4,1,1,61.3,Medium
+EMP10993,32,Male,Sales,Mid,Bachelor,13.2,3.1,21.0,3,1,0,39.5,Medium
+EMP10994,22,Male,Data & Analytics,Junior,PhD,4.0,3.9,42.0,6,7,0,98.0,High
+EMP10995,25,Female,Engineering,Mid,Diploma,3.8,2.7,43.0,6,2,1,60.7,Medium
+EMP10996,47,Female,Customer Success,Mid,MBA,28.2,3.4,10.0,0,0,2,41.1,Medium
+EMP10997,29,Male,Engineering,Lead,MBA,5.9,3.9,13.0,2,1,0,10.8,Low
+EMP10998,35,Male,IT Support,Mid,Bachelor,11.4,2.0,28.0,4,0,0,45.6,Medium
+EMP10999,27,Male,Data & Analytics,Mid,Master,5.1,4.9,42.0,7,6,0,98.0,High
+EMP11000,22,Male,Engineering,Manager,Bachelor,0.9,3.2,14.0,2,1,1,43.1,Medium
+EMP11001,29,Female,Marketing,Junior,Bachelor,6.2,2.0,18.0,2,1,0,6.9,Low
+EMP11002,29,Female,Customer Success,Mid,Diploma,8.1,3.5,38.0,3,2,2,52.7,Medium
+EMP11003,28,Male,HR,Junior,Bachelor,6.6,3.4,39.0,2,1,0,43.8,Medium
+EMP11004,30,Female,Finance,Senior,Master,6.0,3.3,65.0,4,1,3,98.0,High
+EMP11005,32,Female,Operations,Lead,MBA,11.0,4.1,36.0,6,1,1,79.4,High
+EMP11006,30,Female,Operations,Mid,MBA,9.7,3.9,0.0,7,1,1,68.3,High
+EMP11007,23,Male,Customer Success,Lead,Diploma,1.3,3.6,9.0,5,3,0,58.2,Medium
+EMP11008,33,Female,Engineering,Mid,Bachelor,13.3,3.7,43.0,5,3,1,89.7,High
+EMP11009,22,Male,Marketing,Lead,Bachelor,0.0,3.3,8.0,2,2,0,20.7,Low
+EMP11010,22,Male,Engineering,Senior,Bachelor,0.9,4.6,29.0,3,2,0,53.5,Medium
+EMP11011,35,Male,IT Support,Senior,Bachelor,10.7,2.4,17.0,2,2,0,41.4,Medium
+EMP11012,34,Male,IT Support,Junior,Bachelor,9.8,3.5,8.0,3,2,2,27.5,Low
+EMP11013,30,Male,Engineering,Manager,Bachelor,6.7,3.4,54.0,6,2,2,87.5,High
+EMP11014,22,Male,Operations,Senior,MBA,0.0,4.0,,5,1,1,57.3,Medium
+EMP11015,26,Male,IT Support,Mid,Master,2.9,2.8,19.0,7,3,1,80.0,High
+EMP11016,29,Female,Engineering,Lead,Bachelor,6.6,2.2,120.0,5,5,1,98.0,High
+EMP11017,22,Female,Sales,Mid,Master,1.7,3.5,20.0,3,1,1,38.9,Medium
+EMP11018,26,Male,Customer Success,Lead,Bachelor,3.4,3.6,4.0,3,1,1,14.9,Low
+EMP11019,34,Female,Engineering,Junior,Bachelor,8.8,4.4,25.0,3,1,1,27.8,Low
+EMP11020,39,Female,Operations,Senior,MBA,19.3,2.5,30.0,0,1,1,38.4,Medium
+EMP11021,28,Female,Product,Mid,Master,4.3,4.2,35.0,3,0,2,75.2,High
+EMP11022,35,Male,IT Support,Junior,MBA,12.9,5.0,28.0,3,0,2,57.3,Medium
+EMP11023,22,Female,IT Support,Junior,Bachelor,0.9,3.1,22.0,3,0,1,52.2,Medium
+EMP11024,34,Female,IT Support,Junior,MBA,12.4,2.5,5.0,2,0,0,6.5,Low
+EMP11025,26,Female,Data & Analytics,Mid,Master,6.2,3.1,69.0,8,6,2,98.0,High
+EMP11026,32,Male,Customer Success,Mid,Master,11.0,3.4,48.0,4,2,1,72.0,High
+EMP11027,29,Male,Customer Success,Mid,Master,5.3,3.8,12.0,4,0,0,26.9,Low
+EMP11028,38,Female,Product,Mid,MBA,20.4,3.0,3.0,4,1,0,48.5,Medium
+EMP11029,25,Male,Finance,Mid,Master,3.4,4.5,75.0,3,2,1,92.5,High
+EMP11030,34,Male,Engineering,Senior,Master,11.7,2.6,56.0,6,5,2,98.0,High
+EMP11031,29,Male,Sales,Junior,Diploma,8.9,2.2,40.0,7,2,1,87.9,High
+EMP11032,30,Female,Engineering,Lead,MBA,8.5,4.2,51.0,4,2,1,74.7,High
+EMP11033,29,Female,Engineering,Lead,Bachelor,7.8,1.8,26.0,2,1,1,26.7,Low
+EMP11034,25,Male,Engineering,Senior,Master,8.0,3.3,39.0,5,2,1,66.0,High
+EMP11035,30,Female,Operations,Mid,Bachelor,7.4,5.0,14.0,2,0,0,54.8,Medium
+EMP11036,30,Male,Product,Lead,Bachelor,7.4,3.4,1.0,1,1,0,34.2,Low
+EMP11037,32,Female,Operations,Junior,Master,10.2,2.6,33.0,8,1,2,62.2,Medium
+EMP11038,31,Female,Engineering,Junior,Diploma,11.1,3.4,25.0,2,0,1,38.7,Medium
+EMP11039,35,Female,Product,Junior,Diploma,10.0,3.4,19.0,3,0,0,35.0,Medium
+EMP11040,36,Female,Marketing,Senior,Bachelor,10.1,3.5,13.0,3,3,2,59.3,Medium
+EMP11041,24,Male,Finance,Junior,Master,0.8,3.9,20.0,2,1,0,28.8,Low
+EMP11042,36,Female,Product,Mid,Bachelor,10.7,2.7,3.0,2,1,2,44.7,Medium
+EMP11043,23,Male,Sales,Manager,Diploma,0.2,4.6,6.0,0,1,0,29.4,Low
+EMP11044,34,Female,Customer Success,Lead,Diploma,13.0,3.6,3.0,3,0,0,39.2,Medium
+EMP11045,34,Female,Sales,Mid,Master,10.2,3.9,12.0,6,1,1,63.2,Medium
+EMP11046,22,Female,Engineering,Junior,MBA,0.0,3.0,77.0,5,3,1,98.0,High
+EMP11047,31,Male,Engineering,Lead,Master,9.1,4.3,23.0,1,0,1,31.6,Low
+EMP11048,28,Female,Customer Success,Mid,Master,7.7,3.2,14.0,4,0,1,22.8,Low
+EMP11049,26,Male,Engineering,Junior,Bachelor,0.6,3.6,28.0,1,1,1,22.4,Low
+EMP11050,39,Male,Customer Success,Junior,Master,18.6,2.7,25.0,1,0,0,21.9,Low
+EMP11051,27,Female,Marketing,Lead,Master,6.6,2.7,11.0,4,0,1,35.9,Medium
+EMP11052,26,Male,IT Support,Senior,Master,5.9,3.9,36.0,5,3,0,62.6,Medium
+EMP11053,31,Female,Finance,Lead,Bachelor,11.4,3.1,28.0,0,1,0,20.7,Low
+EMP11054,35,Male,IT Support,Lead,Diploma,17.4,2.8,5.0,1,3,1,38.4,Medium
+EMP11055,30,Male,Product,Mid,Bachelor,7.3,2.9,6.0,6,1,0,57.5,Medium
+EMP11056,37,Female,HR,Mid,Master,15.2,3.9,58.0,4,1,2,92.1,High
+EMP11057,34,Male,Data & Analytics,Mid,Master,11.2,3.0,64.0,9,4,2,98.0,High
+EMP11058,22,Male,Data & Analytics,Mid,Master,0.0,3.3,55.0,5,4,1,98.0,High
+EMP11059,27,Female,Sales,Mid,Master,8.1,3.4,,3,0,1,18.6,Low
+EMP11060,27,Male,Customer Success,Senior,Bachelor,2.3,2.1,10.0,5,3,0,44.6,Medium
+EMP11061,33,Female,IT Support,Senior,Bachelor,9.3,2.4,15.0,2,1,1,18.2,Low
+EMP11062,22,Male,HR,Lead,Master,2.8,3.6,12.0,5,1,1,56.3,Medium
+EMP11063,46,Female,Data & Analytics,Mid,Master,26.0,2.9,44.0,6,4,1,98.0,High
+EMP11064,34,Female,Data & Analytics,Senior,Bachelor,11.3,4.1,42.0,8,5,0,98.0,High
+EMP11065,31,Female,HR,Senior,Master,10.7,4.1,15.0,1,2,1,53.3,Medium
+EMP11066,38,Male,Engineering,Mid,Master,16.7,3.9,47.0,4,1,0,59.0,Medium
+EMP11067,45,Female,Engineering,Senior,Master,26.0,4.7,53.0,5,4,2,98.0,High
+EMP11068,36,Female,Product,Junior,MBA,14.1,3.3,7.0,5,1,1,74.7,High
+EMP11069,36,Female,Product,Mid,Bachelor,16.1,3.9,33.0,3,1,1,49.1,Medium
+EMP11070,31,Male,Product,Junior,Bachelor,14.3,3.0,2.0,4,3,2,41.4,Medium
+EMP11071,30,Female,Engineering,Mid,MBA,9.2,5.0,45.0,4,2,1,65.8,High
+EMP11072,28,Female,Engineering,Mid,Master,6.1,4.8,,4,0,0,50.4,Medium
+EMP11073,26,Male,Engineering,Senior,Master,5.4,3.4,22.0,3,0,0,58.0,Medium
+EMP11074,26,Male,IT Support,Manager,MBA,3.3,3.7,18.0,1,2,2,67.9,High
+EMP11075,22,Female,Data & Analytics,Senior,MBA,4.8,4.4,36.0,7,4,0,98.0,High
+EMP11076,30,Male,Data & Analytics,Senior,Diploma,8.4,3.3,68.0,6,4,2,98.0,High
+EMP11077,22,Female,Operations,Mid,Master,0.0,2.9,16.0,1,0,1,30.6,Low
+EMP11078,32,Female,Engineering,Senior,Master,8.3,4.0,26.0,3,1,1,62.3,Medium
+EMP11079,30,Female,IT Support,Junior,Bachelor,10.2,3.5,13.0,3,1,1,47.8,Medium
+EMP11080,31,Male,Finance,Mid,Bachelor,10.7,3.5,11.0,0,0,1,11.7,Low
+EMP11081,27,Male,Engineering,Mid,Master,4.0,2.8,28.0,2,1,1,66.8,High
+EMP11082,49,Female,Data & Analytics,Mid,Bachelor,28.2,2.2,46.0,6,6,1,98.0,High
+EMP11083,39,Male,Customer Success,Junior,Diploma,14.0,3.6,26.0,5,2,1,62.1,Medium
+EMP11084,23,Female,IT Support,Junior,Master,1.4,4.0,43.0,3,1,0,66.0,High
+EMP11085,32,Male,Data & Analytics,Mid,Master,10.9,3.2,98.0,6,5,2,98.0,High
+EMP11086,27,Male,Sales,Manager,Bachelor,8.4,4.4,6.0,1,0,1,28.8,Low
+EMP11087,24,Male,Engineering,Mid,Bachelor,0.5,2.9,35.0,7,2,2,84.3,High
+EMP11088,22,Male,IT Support,Mid,Bachelor,0.0,2.7,9.0,2,0,0,36.9,Medium
+EMP11089,33,Female,Engineering,Junior,Bachelor,9.2,3.4,32.0,6,4,0,90.0,High
+EMP11090,26,Male,IT Support,Senior,Bachelor,1.3,3.3,12.0,1,1,2,27.6,Low
+EMP11091,36,Male,Sales,Mid,Master,16.7,3.9,99.0,3,3,2,98.0,High
+EMP11092,36,Male,Sales,Junior,PhD,17.1,2.9,38.0,3,1,0,22.6,Low
+EMP11093,39,Male,Marketing,Mid,PhD,17.6,4.4,70.0,4,1,2,98.0,High
+EMP11094,25,Male,Engineering,Junior,Master,5.4,4.8,52.0,9,2,4,98.0,High
+EMP11095,33,Female,Engineering,Junior,Bachelor,11.3,3.4,54.0,5,2,2,98.0,High
+EMP11096,34,Male,Engineering,Junior,MBA,11.8,4.3,42.0,11,2,1,98.0,High
+EMP11097,28,Male,Engineering,Junior,PhD,5.3,2.7,38.0,8,1,0,80.4,High
+EMP11098,26,Male,HR,Junior,Bachelor,3.4,4.2,5.0,3,2,2,54.8,Medium
+EMP11099,40,Other,Product,Mid,Master,14.9,4.1,16.0,5,2,1,50.8,Medium
+EMP11100,32,Male,Engineering,Senior,Bachelor,10.5,4.0,12.0,1,0,2,44.4,Medium
+EMP11101,34,Male,IT Support,Mid,MBA,11.9,3.4,13.0,1,1,0,27.2,Low
+EMP11102,26,Female,Customer Success,Mid,Diploma,5.5,1.3,13.0,4,1,0,44.8,Medium
+EMP11103,23,Female,IT Support,Mid,Bachelor,1.2,3.0,13.0,1,0,1,41.0,Medium
+EMP11104,27,Male,IT Support,Manager,PhD,4.7,3.0,81.0,2,4,1,98.0,High
+EMP11105,30,Male,Engineering,Mid,Master,6.3,2.7,64.0,4,3,2,98.0,High
+EMP11106,24,Female,Data & Analytics,Junior,Diploma,2.1,3.5,28.0,5,5,2,98.0,High
+EMP11107,30,Male,HR,Senior,Master,9.5,3.1,16.0,0,1,1,29.7,Low
+EMP11108,22,Female,Operations,Junior,MBA,0.0,2.8,10.0,5,2,2,60.1,Medium
+EMP11109,24,Female,Engineering,Mid,Bachelor,2.2,2.7,20.0,4,0,1,41.2,Medium
+EMP11110,35,Male,Finance,Mid,Bachelor,13.5,2.9,29.0,4,1,1,45.6,Medium
+EMP11111,34,Male,Engineering,Lead,Bachelor,10.6,4.2,25.0,2,2,1,39.7,Medium
+EMP11112,28,Male,Engineering,Mid,Diploma,4.8,2.9,27.0,4,1,1,49.3,Medium
+EMP11113,24,Female,Marketing,Senior,MBA,2.5,3.0,35.0,3,1,1,43.8,Medium
+EMP11114,24,Male,Sales,Manager,MBA,0.0,3.1,30.0,2,2,1,50.2,Medium
+EMP11115,28,Male,Sales,Junior,Diploma,6.7,3.6,3.0,5,1,1,56.1,Medium
+EMP11116,34,Female,Engineering,Mid,Bachelor,10.2,3.7,35.0,5,2,0,66.7,High
+EMP11117,36,Other,Customer Success,Mid,Bachelor,16.1,1.3,10.0,2,1,1,37.3,Medium
+EMP11118,28,Male,Engineering,Mid,Bachelor,10.7,4.1,18.0,6,1,2,63.0,Medium
+EMP11119,24,Female,Engineering,Mid,Bachelor,0.3,4.4,13.0,2,1,1,68.2,High
+EMP11120,32,Male,Customer Success,Lead,Bachelor,11.1,2.7,12.0,3,1,1,60.3,Medium
+EMP11121,26,Male,IT Support,Senior,Master,2.5,2.7,16.0,2,3,1,47.5,Medium
+EMP11122,27,Male,Customer Success,Senior,Bachelor,7.1,3.1,5.0,3,1,1,40.0,Medium
+EMP11123,38,Male,Finance,Mid,Bachelor,13.5,2.9,21.0,4,2,1,45.2,Medium
+EMP11124,35,Male,Operations,Lead,Bachelor,14.0,3.6,26.0,3,0,2,50.5,Medium
+EMP11125,31,Male,Sales,Manager,Bachelor,7.3,2.0,5.0,5,1,1,37.4,Medium
+EMP11126,23,Female,Engineering,Lead,Diploma,0.6,2.6,13.0,2,0,0,31.4,Low
+EMP11127,32,Female,Data & Analytics,Junior,MBA,7.9,4.5,59.0,6,4,3,98.0,High
+EMP11128,37,Female,Data & Analytics,Senior,Diploma,16.6,2.8,25.0,4,3,1,91.5,High
+EMP11129,28,Male,Engineering,Junior,Bachelor,4.3,4.3,62.0,4,2,3,98.0,High
+EMP11130,39,Male,Operations,Mid,Bachelor,18.1,3.6,18.0,2,3,0,43.4,Medium
+EMP11131,38,Male,Marketing,Junior,MBA,15.3,2.1,7.0,3,0,0,27.6,Low
+EMP11132,40,Female,Engineering,Senior,Bachelor,17.8,3.8,17.0,5,3,2,87.3,High
+EMP11133,32,Female,Engineering,Senior,Bachelor,10.3,3.3,12.0,4,0,0,42.7,Medium
+EMP11134,34,Male,Operations,Junior,Bachelor,10.5,3.1,5.0,1,0,1,23.1,Low
+EMP11135,39,Male,Engineering,Mid,Bachelor,17.4,3.6,15.0,7,1,1,78.7,High
+EMP11136,33,Male,Customer Success,Mid,Bachelor,14.1,3.7,17.0,1,0,1,41.8,Medium
+EMP11137,27,Male,Marketing,Mid,Bachelor,3.4,3.9,,1,2,0,37.2,Medium
+EMP11138,28,Male,Marketing,Junior,Master,8.3,4.2,22.0,4,4,1,72.9,High
+EMP11139,32,Female,Sales,Mid,Bachelor,13.0,3.7,16.0,4,2,2,60.9,Medium
+EMP11140,23,Female,Finance,Senior,Bachelor,0.0,2.4,6.0,3,2,1,37.8,Medium
+EMP11141,30,Male,Product,Junior,MBA,5.1,3.1,1.0,2,0,0,10.7,Low
+EMP11142,37,Male,Operations,Junior,Bachelor,15.6,5.0,1.0,2,1,1,36.8,Medium
+EMP11143,22,Other,Sales,Mid,Bachelor,0.0,3.9,0.0,3,0,0,20.7,Low
+EMP11144,40,Male,Engineering,Manager,MBA,21.7,5.0,36.0,5,1,2,98.0,High
+EMP11145,37,Male,Customer Success,Senior,Bachelor,15.1,4.4,7.0,2,1,2,37.3,Medium
+EMP11146,28,Male,Finance,Senior,Bachelor,4.4,3.6,29.0,4,0,3,50.1,Medium
+EMP11147,34,Male,Operations,Mid,Master,9.7,3.6,,2,1,1,50.4,Medium
+EMP11148,31,Male,Customer Success,Mid,Bachelor,11.2,3.4,11.0,2,0,1,32.1,Low
+EMP11149,38,Female,Customer Success,Junior,Master,14.9,2.2,21.0,2,1,0,30.5,Low
+EMP11150,36,Male,Operations,Senior,MBA,14.1,3.4,22.0,1,1,1,51.0,Medium
+EMP11151,22,Male,Finance,Lead,Bachelor,1.9,4.2,6.0,3,0,1,27.9,Low
+EMP11152,34,Female,Operations,Senior,Master,11.0,3.0,10.0,4,1,2,69.6,High
+EMP11153,29,Male,Operations,Lead,Master,6.9,3.7,23.0,4,0,1,37.4,Medium
+EMP11154,31,Female,Sales,Senior,Bachelor,9.0,4.0,7.0,2,2,2,40.3,Medium
+EMP11155,26,Female,HR,Junior,Master,5.4,2.8,19.0,2,0,2,40.2,Medium
+EMP11156,41,Male,Engineering,Lead,Bachelor,20.2,3.1,31.0,6,2,2,98.0,High
+EMP11157,37,Female,Customer Success,Junior,Master,14.6,2.7,20.0,3,0,0,28.7,Low
+EMP11158,26,Male,Customer Success,Mid,Bachelor,4.1,2.8,17.0,8,5,2,98.0,High
+EMP11159,22,Other,Engineering,Junior,Master,0.0,2.5,34.0,5,2,1,56.2,Medium
+EMP11160,28,Male,Finance,Junior,Bachelor,3.0,2.8,24.0,1,2,0,50.7,Medium
+EMP11161,33,Other,Engineering,Mid,MBA,11.5,4.4,34.0,9,1,0,78.3,High
+EMP11162,32,Female,Product,Mid,Bachelor,13.8,2.8,14.0,5,2,1,68.8,High
+EMP11163,38,Male,HR,Mid,Bachelor,14.2,3.5,20.0,4,4,0,78.4,High
+EMP11164,35,Male,Engineering,Mid,Master,11.5,3.0,57.0,6,2,2,79.3,High
+EMP11165,36,Other,Finance,Junior,Master,12.3,4.2,18.0,2,1,1,47.3,Medium
+EMP11166,32,Female,Finance,Junior,Master,11.4,4.3,18.0,3,0,2,41.9,Medium
+EMP11167,22,Male,Marketing,Mid,Master,0.9,4.0,34.0,4,0,1,61.1,Medium
+EMP11168,29,Female,Engineering,Mid,MBA,6.7,3.6,28.0,3,0,1,36.5,Medium
+EMP11169,37,Male,Product,Senior,MBA,13.2,3.2,1.0,6,1,0,39.2,Medium
+EMP11170,30,Male,Sales,Senior,Bachelor,8.2,2.6,40.0,6,1,0,85.0,High
+EMP11171,34,Male,IT Support,Lead,Master,8.9,4.8,9.0,3,2,0,58.7,Medium
+EMP11172,29,Male,Sales,Senior,MBA,7.3,2.9,25.0,5,1,0,43.5,Medium
+EMP11173,24,Female,Engineering,Mid,Diploma,3.7,3.9,38.0,6,2,2,98.0,High
+EMP11174,30,Male,Sales,Senior,PhD,5.5,4.1,70.0,3,2,2,64.4,Medium
+EMP11175,32,Female,Marketing,Mid,Bachelor,6.9,3.0,,3,1,0,31.2,Low
+EMP11176,27,Male,HR,Mid,Bachelor,8.2,4.1,16.0,2,1,0,21.4,Low
+EMP11177,29,Male,Engineering,Senior,Master,5.8,3.9,30.0,2,0,1,48.2,Medium
+EMP11178,25,Male,HR,Mid,Master,5.3,4.6,15.0,2,0,1,31.3,Low
+EMP11179,37,Male,Marketing,Senior,Master,14.7,3.1,10.0,2,0,0,13.9,Low
+EMP11180,29,Male,IT Support,Lead,Master,6.7,2.5,23.0,1,1,2,34.2,Low
+EMP11181,39,Male,Product,Lead,MBA,17.9,3.0,12.0,2,1,0,25.6,Low
+EMP11182,40,Male,Sales,Lead,Bachelor,16.2,3.5,2.0,4,1,0,39.4,Medium
+EMP11183,30,Male,IT Support,Mid,MBA,8.3,3.4,17.0,3,2,0,59.5,Medium
+EMP11184,24,Male,Engineering,Mid,Bachelor,1.2,3.1,36.0,4,0,1,78.3,High
+EMP11185,22,Male,IT Support,Mid,Bachelor,0.0,2.1,26.0,3,1,0,40.0,Medium
+EMP11186,22,Female,Operations,Mid,Master,0.7,3.7,50.0,6,2,0,87.6,High
+EMP11187,22,Female,Engineering,Senior,MBA,0.0,4.8,21.0,3,2,0,64.9,Medium
+EMP11188,39,Male,Product,Senior,Bachelor,16.7,3.7,55.0,3,1,2,75.7,High
+EMP11189,31,Male,Operations,Senior,Bachelor,6.6,3.8,36.0,5,1,0,55.3,Medium
+EMP11190,33,Male,Engineering,Mid,Diploma,14.2,3.8,18.0,4,2,0,79.6,High
+EMP11191,22,Female,Sales,Junior,Bachelor,1.8,3.7,3.0,1,0,0,10.9,Low
+EMP11192,23,Male,Product,Mid,Master,2.9,4.1,18.0,2,0,0,32.4,Low
+EMP11193,36,Male,Sales,Junior,Master,13.4,3.7,17.0,6,1,1,44.2,Medium
+EMP11194,32,Male,Engineering,Lead,Master,6.5,3.2,35.0,5,3,0,69.8,High
+EMP11195,30,Male,Customer Success,Mid,Master,11.9,2.8,24.0,0,0,0,47.0,Medium
+EMP11196,34,Male,IT Support,Junior,Bachelor,11.9,3.2,25.0,0,1,1,43.1,Medium
+EMP11197,40,Female,IT Support,Junior,Master,16.5,3.6,21.0,6,4,0,81.7,High
+EMP11198,29,Male,HR,Senior,Bachelor,7.8,3.2,2.0,1,0,0,30.1,Low
+EMP11199,31,Female,Engineering,Senior,Master,11.3,3.6,55.0,5,3,2,82.7,High
